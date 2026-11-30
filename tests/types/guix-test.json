@@ -43,6 +43,47 @@
       "expected_message": null
     },
     {
+      "description": "Parse a PURL with a Guix git-version string.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix/example-tool@1.4.0-1.9e8c3d2",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "example-tool",
+        "version": "1.4.0-1.9e8c3d2",
+        "qualifiers": null,
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "description": "Validate a PURL with a Guix git-version string.",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:guix/guix/example-tool@1.4.0-1.9e8c3d2",
+      "expected_output": "pkg:guix/guix/example-tool@1.4.0-1.9e8c3d2",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "description": "Build a Guix git-versioned PURL from the official Guix channel.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "example-tool",
+        "version": "1.4.0-1.9e8c3d2",
+        "qualifiers": null,
+        "subpath": null
+      },
+      "expected_output": "pkg:guix/guix/example-tool@1.4.0-1.9e8c3d2",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
       "description": "Parse a PURL selecting the doc output of glib.",
       "test_group": "required",
       "test_type": "parse",
@@ -99,6 +140,122 @@
         "version": null,
         "qualifiers": {
           "output": "bin"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "description": "Parse a PURL with commit, module, system, and variable qualifiers.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix/inkscape@1.4.4?commit=e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039&module=gnu%2Fpackages%2Finkscape&system=x86_64-linux&variable=inkscape%2Fpinned",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "inkscape",
+        "version": "1.4.4",
+        "qualifiers": {
+          "commit": "e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039",
+          "module": "gnu/packages/inkscape",
+          "system": "x86_64-linux",
+          "variable": "inkscape/pinned"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "description": "Validate a canonical PURL with commit, module, system, and variable qualifiers.",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:guix/guix/inkscape@1.4.4?commit=e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039&module=gnu%2Fpackages%2Finkscape&system=x86_64-linux&variable=inkscape%2Fpinned",
+      "expected_output": "pkg:guix/guix/inkscape@1.4.4?commit=e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039&module=gnu%2Fpackages%2Finkscape&system=x86_64-linux&variable=inkscape%2Fpinned",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "description": "Build a PURL with commit, module, system, and variable qualifiers.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "inkscape",
+        "version": "1.4.4",
+        "qualifiers": {
+          "commit": "e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039",
+          "module": "gnu/packages/inkscape",
+          "system": "x86_64-linux",
+          "variable": "inkscape/pinned"
+        },
+        "subpath": null
+      },
+      "expected_output": "pkg:guix/guix/inkscape@1.4.4?commit=e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039&module=gnu%2Fpackages%2Finkscape&system=x86_64-linux&variable=inkscape%2Fpinned",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "description": "Parse a cross-compiled package PURL with system and target qualifiers.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix/hello@2.12.1?system=x86_64-linux&target=aarch64-linux-gnu",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "hello",
+        "version": "2.12.1",
+        "qualifiers": {
+          "system": "x86_64-linux",
+          "target": "aarch64-linux-gnu"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "description": "Validate a canonical cross-compilation PURL with system and target qualifiers.",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:guix/guix/hello@2.12.1?system=x86_64-linux&target=aarch64-linux-gnu",
+      "expected_output": "pkg:guix/guix/hello@2.12.1?system=x86_64-linux&target=aarch64-linux-gnu",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "description": "Build a cross-compiled package PURL with system and target qualifiers.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "hello",
+        "version": "2.12.1",
+        "qualifiers": {
+          "system": "x86_64-linux",
+          "target": "aarch64-linux-gnu"
+        },
+        "subpath": null
+      },
+      "expected_output": "pkg:guix/guix/hello@2.12.1?system=x86_64-linux&target=aarch64-linux-gnu",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "description": "Parse a versioned package from guix-science with its repository URL.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix-science/python-scanpy@1.10.2?repository_url=https:%2F%2Fcodeberg.org%2Fguix-science%2Fguix-science.git",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix-science",
+        "name": "python-scanpy",
+        "version": "1.10.2",
+        "qualifiers": {
+          "repository_url": "https://codeberg.org/guix-science/guix-science.git"
         },
         "subpath": null
       },
