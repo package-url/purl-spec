@@ -285,7 +285,7 @@
         "subpath": null
       },
       "expected_failure": false,
-      "expected_message": null
+      "expected_message": "Applied normalization_rules to convert input string to valid form."
     },
     {
       "description": "pypi names have normalization rules.",
