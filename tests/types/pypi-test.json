@@ -2,7 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
-      "description": "pypi names have special rules and not case sensitive. Roundtrip an input purl to canonical.",
+      "description": "pypi names have special rules and are not case sensitive.",
       "test_group": "recommended",
       "test_type": "validate",
       "input": "pkg:PYPI/Django_package@1.11.1.dev1",
@@ -11,7 +11,7 @@
       "expected_message": null
     },
     {
-      "description": "pypi names have special rules and not case sensitive",
+      "description": "pypi names have special rules and are not case sensitive.",
       "test_group": "required",
       "test_type": "parse",
       "input": "pkg:PYPI/Django_package@1.11.1.dev1",
@@ -27,7 +27,7 @@
       "expected_message": null
     },
     {
-      "description": "pypi names have special rules and not case sensitive. Roundtrip a canonical input to canonical output.",
+      "description": "pypi names have special rules and are not case sensitive.",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:pypi/django-package@1.11.1.dev1",
@@ -36,7 +36,7 @@
       "expected_message": null
     },
     {
-      "description": "pypi names have special rules and not case sensitive",
+      "description": "pypi names have special rules and are not case sensitive.",
       "test_group": "required",
       "test_type": "build",
       "input": {
@@ -282,10 +282,10 @@
         "name": "my-pypi-package",
         "version": "1.11.1.dev1",
         "qualifiers": null,
-        "subpath": "Applied normalization_rules to convert input string to valid form."
+        "subpath": null
       },
       "expected_failure": false,
-      "expected_message": null
+      "expected_message": "Applied normalization_rules to convert input string to valid form."
     },
     {
       "description": "pypi names have normalization rules.",
@@ -297,7 +297,7 @@
         "name": "My.PyPI_.--._Package",
         "version": "1.11.1.dev1",
         "qualifiers": null,
-        "subpath": "Applied normalization_rules to convert input string to valid form."
+        "subpath": null
       },
       "expected_output": "pkg:pypi/my-pypi-package@1.11.1.dev1",
       "expected_failure": false,
