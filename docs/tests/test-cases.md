@@ -37,9 +37,11 @@ message handling implemented by a PURL tool.
 The `test_case_id` is an identifer for each test case in a `*-test.json` test file.
 Each such identifier:
 - is unique within that file;
-- has the form `<test-level/type>-nnn`, where `<test-level/type>` is the name
-  of the test file followed by a sequential number of at least three digits;
-  and
+- has the format: `<specification or type>-nnn`, where
+  - 'specification' is the prefix for test cases in the test file:
+    `tests/spec/specification-test.json`, and
+  - 'type' is the name of a PURL `type` from a file in:`tests/types`; 
+ - has a sequential number of at least three digits;
 - is assigned according to the current order of the test cases in that file.
 
 For operational consistency, it is important to ensure that:
@@ -47,6 +49,10 @@ For operational consistency, it is important to ensure that:
   sequential number; and
 - no test_case_id numbers are reused -- if a test case is deleted, there will
   be a gap.
+
+The `test_case_id` property is optional in PURL test schema v0.2 but it will
+probably be a required `purl_test`property in a future version of the PURL
+test schema.
 
 ### description
 The test case `description` should succinctly describe the test case scope
