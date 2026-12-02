@@ -51,7 +51,7 @@ For operational consistency, it is important to ensure that:
   be a gap.
 
 The `test_case_id` property is optional in PURL test schema v0.2 but it will
-probably be a required `purl_test`property in a future version of the PURL
+probably be a required `purl_test` property in a future version of the PURL
 test schema.
 
 ### description
