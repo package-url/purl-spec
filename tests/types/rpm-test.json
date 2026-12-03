@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "rpm-001",
       "description": "rpm often use qualifiers. Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -11,6 +12,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "rpm-002",
       "description": "rpm often use qualifiers",
       "test_group": "required",
       "test_type": "parse",
@@ -19,6 +21,7 @@
       "expected_message": "Should fail as qualifier keys are not in lowercase"
     },
     {
+      "test_case_id": "rpm-003",
       "description": "rpm often use qualifiers. Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -28,6 +31,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "rpm-004",
       "description": "rpm often use qualifiers",
       "test_group": "required",
       "test_type": "build",
@@ -47,6 +51,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "rpm-005",
       "description": "Parse test for PURL type: rpm",
       "test_group": "required",
       "test_type": "parse",
@@ -66,6 +71,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "rpm-006",
       "description": "Roundtrip test for PURL type: rpm",
       "test_group": "required",
       "test_type": "validate",
@@ -75,6 +81,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "rpm-007",
       "description": "Build test  for PURL type: rpm",
       "test_group": "required",
       "test_type": "build",
@@ -94,6 +101,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "rpm-008",
       "description": "Parse test for PURL type: rpm",
       "test_group": "required",
       "test_type": "parse",
@@ -114,6 +122,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "rpm-009",
       "description": "Roundtrip test for PURL type: rpm",
       "test_group": "required",
       "test_type": "validate",
@@ -123,6 +132,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "rpm-010",
       "description": "Build test  for PURL type: rpm",
       "test_group": "required",
       "test_type": "build",

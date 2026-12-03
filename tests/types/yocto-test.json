@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "yocto-001",
       "description": "basic yocto recipe test",
       "test_group": "required",
       "test_type": "parse",

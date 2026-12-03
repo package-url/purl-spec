@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "mlflow-001",
       "description": "MLflow model tracked in Azure Databricks (case insensitive). Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -11,6 +12,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-002",
       "description": "MLflow model tracked in Azure Databricks (case insensitive)",
       "test_group": "required",
       "test_type": "parse",
@@ -29,6 +31,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-003",
       "description": "MLflow model tracked in Azure Databricks (case insensitive). Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -38,6 +41,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-004",
       "description": "MLflow model tracked in Azure Databricks (case insensitive)",
       "test_group": "required",
       "test_type": "build",
@@ -56,6 +60,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-005",
       "description": "MLflow model tracked in Azure ML (case sensitive). Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -65,6 +70,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-006",
       "description": "MLflow model tracked in Azure ML (case sensitive)",
       "test_group": "required",
       "test_type": "parse",
@@ -83,6 +89,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-007",
       "description": "MLflow model tracked in Azure ML (case sensitive). Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -92,6 +99,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-008",
       "description": "MLflow model tracked in Azure ML (case sensitive)",
       "test_group": "required",
       "test_type": "build",
@@ -110,6 +118,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-009",
       "description": "MLflow model with unique identifiers. Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -119,6 +128,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-010",
       "description": "MLflow model with unique identifiers",
       "test_group": "required",
       "test_type": "parse",
@@ -139,6 +149,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-011",
       "description": "MLflow model with unique identifiers. Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -148,6 +159,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-012",
       "description": "MLflow model with unique identifiers",
       "test_group": "required",
       "test_type": "build",
@@ -168,6 +180,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-013",
       "description": "Parse test for PURL type: mlflow",
       "test_group": "required",
       "test_type": "parse",
@@ -186,6 +199,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-014",
       "description": "Roundtrip test for PURL type: mlflow",
       "test_group": "required",
       "test_type": "validate",
@@ -195,6 +209,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-015",
       "description": "Build test  for PURL type: mlflow",
       "test_group": "required",
       "test_type": "build",
@@ -213,6 +228,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-016",
       "description": "Parse test for PURL type: mlflow",
       "test_group": "required",
       "test_type": "parse",
@@ -233,6 +249,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-017",
       "description": "Roundtrip test for PURL type: mlflow",
       "test_group": "required",
       "test_type": "validate",
@@ -242,6 +259,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "mlflow-018",
       "description": "Build test for PURL type: mlflow",
       "test_group": "required",
       "test_type": "build",

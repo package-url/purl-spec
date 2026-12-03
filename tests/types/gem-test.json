@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "gem-001",
       "description": "Ruby gems can use qualifiers. Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -11,6 +12,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "gem-002",
       "description": "Ruby gems can use qualifiers",
       "test_group": "required",
       "test_type": "parse",
@@ -19,6 +21,7 @@
       "expected_message": "Should fail due to qualifier key not in lowercase"
     },
     {
+      "test_case_id": "gem-003",
       "description": "Ruby gems can use qualifiers. Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -28,6 +31,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "gem-004",
       "description": "Ruby gems can use qualifiers",
       "test_group": "required",
       "test_type": "build",
@@ -46,6 +50,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "gem-005",
       "description": "Parse test for PURL type: gem",
       "test_group": "required",
       "test_type": "parse",
@@ -62,6 +67,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "gem-006",
       "description": "Roundtrip test for PURL type: gem",
       "test_group": "required",
       "test_type": "validate",
@@ -71,6 +77,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "gem-007",
       "description": "Build test  for PURL type: gem",
       "test_group": "required",
       "test_type": "build",
@@ -87,6 +94,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "gem-008",
       "description": "Parse test for PURL type: gem",
       "test_group": "required",
       "test_type": "parse",
@@ -105,6 +113,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "gem-009",
       "description": "Roundtrip test for PURL type: gem",
       "test_group": "required",
       "test_type": "validate",
@@ -114,6 +123,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "gem-010",
       "description": "Build test  for PURL type: gem",
       "test_group": "required",
       "test_type": "build",
