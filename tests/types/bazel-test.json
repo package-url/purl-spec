@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "bazel-001",
       "description": "bazel module with default registry",
       "test_group": "required",
       "test_type": "validate",
@@ -11,6 +12,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-002",
       "description": "bazel module with default registry",
       "test_group": "required",
       "test_type": "parse",
@@ -29,6 +31,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-003",
       "description": "bazel module with default registry",
       "test_group": "required",
       "test_type": "build",
@@ -45,6 +48,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-004",
       "description": "bazel module with custom registry",
       "test_group": "recommended",
       "test_type": "validate",
@@ -54,6 +58,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-005",
       "description": "bazel module with custom registry",
       "test_group": "required",
       "test_type": "parse",
@@ -72,6 +77,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-006",
       "description": "bazel module with custom registry",
       "test_group": "recommended",
       "test_type": "build",
@@ -90,6 +96,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-007",
       "description": "bazel module with relaxed semver version",
       "test_group": "required",
       "test_type": "validate",
@@ -99,6 +106,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-008",
       "description": "bazel module with relaxed semver version",
       "test_group": "required",
       "test_type": "parse",
@@ -115,6 +123,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-009",
       "description": "bazel module with relaxed semver version",
       "test_group": "required",
       "test_type": "build",
@@ -131,6 +140,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-010",
       "description": "bazel module names are actually all lowercased, but this is not enforced by the PURL type spec for reasons",
       "test_group": "required",
       "test_type": "validate",
@@ -140,6 +150,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-011",
       "description": "bazel module names are actually all lowercased, but this is not enforced by the PURL type spec for reasons",
       "test_group": "required",
       "test_type": "parse",
@@ -156,6 +167,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-012",
       "description": "bazel module names are actually all lowercased, but this is not enforced by the PURL type spec for reasons",
       "test_group": "required",
       "test_type": "build",
@@ -172,6 +184,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-013",
       "description": "bazel module with multi-segment package",
       "test_group": "required",
       "test_type": "validate",
@@ -181,6 +194,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-014",
       "description": "bazel module with multi-segment package",
       "test_group": "required",
       "test_type": "parse",
@@ -197,6 +211,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-015",
       "description": "bazel module with multi-segment package",
       "test_group": "required",
       "test_type": "build",
@@ -213,6 +228,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-016",
       "description": "bazel module with target reference",
       "test_group": "required",
       "test_type": "validate",
@@ -222,6 +238,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-017",
       "description": "bazel module with target reference",
       "test_group": "required",
       "test_type": "parse",
@@ -238,6 +255,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-018",
       "description": "bazel module with target reference",
       "test_group": "required",
       "test_type": "build",
@@ -254,6 +272,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-019",
       "description": "bazel module with single-segment package",
       "test_group": "required",
       "test_type": "validate",
@@ -263,6 +282,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-020",
       "description": "bazel module with single-segment package",
       "test_group": "required",
       "test_type": "parse",
@@ -279,6 +299,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "bazel-021",
       "description": "bazel module with single-segment package",
       "test_group": "required",
       "test_type": "build",

@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "huggingface-001",
       "description": "minimal Hugging Face model. Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -11,6 +12,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-002",
       "description": "minimal Hugging Face model",
       "test_group": "required",
       "test_type": "parse",
@@ -27,6 +29,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-003",
       "description": "minimal Hugging Face model. Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -36,6 +39,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-004",
       "description": "minimal Hugging Face model",
       "test_group": "required",
       "test_type": "build",
@@ -52,6 +56,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-005",
       "description": "Hugging Face model with staging endpoint. Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -61,6 +66,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-006",
       "description": "Hugging Face model with staging endpoint",
       "test_group": "required",
       "test_type": "parse",
@@ -79,6 +85,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-007",
       "description": "Hugging Face model with staging endpoint. Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -88,6 +95,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-008",
       "description": "Hugging Face model with staging endpoint",
       "test_group": "required",
       "test_type": "build",
@@ -106,6 +114,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-009",
       "description": "Hugging Face model with various cases. Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -115,6 +124,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-010",
       "description": "Hugging Face model with various cases",
       "test_group": "required",
       "test_type": "parse",
@@ -131,6 +141,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-011",
       "description": "Hugging Face model with various cases. Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -140,6 +151,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-012",
       "description": "Hugging Face model with various cases",
       "test_group": "required",
       "test_type": "build",
@@ -156,6 +168,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-013",
       "description": "Parse test for PURL type: huggingface",
       "test_group": "required",
       "test_type": "parse",
@@ -172,6 +185,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-014",
       "description": "Roundtrip test for PURL type: huggingface",
       "test_group": "required",
       "test_type": "validate",
@@ -181,6 +195,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-015",
       "description": "Build test  for PURL type: huggingface",
       "test_group": "required",
       "test_type": "build",
@@ -197,6 +212,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-016",
       "description": "Parse test for PURL type: huggingface",
       "test_group": "required",
       "test_type": "parse",
@@ -215,6 +231,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-017",
       "description": "Roundtrip test for PURL type: huggingface",
       "test_group": "required",
       "test_type": "validate",
@@ -224,6 +241,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "huggingface-018",
       "description": "Build test  for PURL type: huggingface",
       "test_group": "required",
       "test_type": "build",

@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "luarocks-001",
       "description": "Parse test for PURL type: luarocks",
       "test_group": "required",
       "test_type": "parse",
@@ -18,6 +19,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "luarocks-002",
       "description": "Roundtrip test for PURL type: luarocks",
       "test_group": "required",
       "test_type": "validate",
@@ -27,6 +29,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "luarocks-003",
       "description": "Build test  for PURL type: luarocks",
       "test_group": "required",
       "test_type": "build",
@@ -43,6 +46,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "luarocks-004",
       "description": "Parse test for PURL type: luarocks",
       "test_group": "required",
       "test_type": "parse",
@@ -59,6 +63,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "luarocks-005",
       "description": "Roundtrip test for PURL type: luarocks",
       "test_group": "required",
       "test_type": "validate",
@@ -68,6 +73,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "luarocks-006",
       "description": "Build test  for PURL type: luarocks",
       "test_group": "required",
       "test_type": "build",
@@ -84,6 +90,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "luarocks-007",
       "description": "Parse test for PURL type: luarocks",
       "test_group": "required",
       "test_type": "parse",
@@ -102,6 +109,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "luarocks-008",
       "description": "Roundtrip test for PURL type: luarocks",
       "test_group": "required",
       "test_type": "validate",
@@ -111,6 +119,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "luarocks-009",
       "description": "Build test  for PURL type: luarocks",
       "test_group": "required",
       "test_type": "build",
