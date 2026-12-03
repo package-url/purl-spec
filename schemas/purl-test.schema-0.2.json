@@ -79,6 +79,17 @@
         "input"
       ],
       "properties": {
+        "test_case_id": {
+          "title": "Test case identifier",
+          "description": "An identifer for each test case in a *-test.json test file, unique within that file, with the form <test-level/type>-nnn, where <test-level/type> is the name of the test file followed by a sequential number of at least three digits, assigned according to the current order of the test cases in that test file.",
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9.-]*-[0-9]{3,}$",
+          "examples": [
+            "pypi-001",
+            "vscode-extension-007"
+          ],
+          "$comment": "Uniqueness, sequential numbering, ordering and non-reuse of test_case_id values are intended to be enforced by CI checks, not by this schema."
+        },
         "description": {
           "title": "Test description",
           "description": "A description for this test.",
