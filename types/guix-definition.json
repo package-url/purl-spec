@@ -1,0 +1,77 @@
+{
+  "$schema": "https://packageurl.org/purl-schemas/purl-type-definition.schema-1.1.json",
+  "$id": "https://packageurl.org/purl-types/guix-definition.json",
+  "type": "guix",
+  "type_name": "GNU Guix",
+  "description": "Packages defined for GNU Guix, including packages provided by the official and third-party Guix channels.",
+  "repository": {
+    "use_repository": true,
+    "default_repository_url": "https://git.guix.gnu.org/guix.git",
+    "note": "The default repository is the official GNU Guix channel. Additional channels can be identified using the namespace and repository_url qualifier."
+  },
+  "namespace_definition": {
+    "requirement": "required",
+    "case_sensitive": true,
+    "native_name": "channel name",
+    "note": "The namespace identifies the Guix channel providing the package. It is required for consistency across all Guix PURLs. Use 'guix' for the official GNU Guix channel, yielding PURLs such as pkg:guix/guix/<name>. For packages from other channels, use the corresponding channel name (e.g. 'nonguix' or 'guix-science') as the namespace and provide the repository_url qualifier to identify the channel's Git repository. Channel names are not globally unique, so the repository_url qualifier helps distinguish channels with the same name."
+  },
+  "name_definition": {
+    "requirement": "required",
+    "case_sensitive": true,
+    "native_name": "package name",
+    "note": "The name is the Guix package record's 'name' field."
+  },
+  "version_definition": {
+    "requirement": "optional",
+    "native_name": "version",
+    "note": "The version is the Guix package record's 'version' field, including Guix 'git-version' strings (such as '1.4.0-1.9e8c3d2')."
+  },
+  "qualifiers_definition": [
+    {
+      "key": "commit",
+      "requirement": "optional",
+      "description": "The full Git commit ID of the Guix channel repository containing the package definition (identified by repository_url for non-default channels, or the official 'guix' channel repository otherwise). This identifies the channel revision, not the upstream source commit that may appear in 'git-version' strings. Pinning a single channel's commit does not by itself guarantee build reproducibility when cross-channel dependencies are involved. Reproducing the complete environment requires compatible revisions of all relevant channels, typically recorded in a channel specification such as 'channels.scm'."
+    },
+    {
+      "key": "module",
+      "requirement": "optional",
+      "description": "The Guile module containing the package definition, expressed as a slash-separated path relative to the channel repository, without the .scm suffix (e.g., 'gnu/packages/inkscape', corresponding to the Guile module '(gnu packages inkscape)'). Use together with 'variable' to identify a specific package definition."
+    },
+    {
+      "key": "output",
+      "requirement": "optional",
+      "default_value": "out",
+      "description": "The selected output of the Guix package. Output names are package-specific; examples include 'out', 'bin', 'lib', 'doc', and 'debug'. When omitted, the default 'out' output is assumed."
+    },
+    {
+      "key": "repository_url",
+      "requirement": "optional",
+      "description": "The URL of the Git repository containing the Guix channel and package definitions. This qualifier should be provided for non-default channels to identify their repository. It is not the upstream source repository URL or a binary substitute server URL."
+    },
+    {
+      "key": "system",
+      "requirement": "optional",
+      "description": "The Guix system identifier selected with the --system option specifying the build system architecture (e.g., 'x86_64-linux' or 'aarch64-linux')."
+    },
+    {
+      "key": "target",
+      "requirement": "optional",
+      "description": "The GNU configuration triplet selected with the --target option when cross-compiling a Guix package (e.g., 'aarch64-linux-gnu' or 'x86_64-w64-mingw32')."
+    },
+    {
+      "key": "variable",
+      "requirement": "optional",
+      "description": "The Scheme variable name bound to the package definition within the specified Guile module (e.g., 'inkscape/pinned'). Use together with 'module' to identify a specific package definition."
+    }
+  ],
+  "examples": [
+    "pkg:guix/guix/drawing@1.0.2",
+    "pkg:guix/guix/bvi@1.5.0",
+    "pkg:guix/guix/glib?output=doc",
+    "pkg:guix/guix/glib?output=bin",
+    "pkg:guix/guix/inkscape@1.4.4?commit=e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039&module=gnu%2Fpackages%2Finkscape&system=x86_64-linux&variable=inkscape%2Fpinned",
+    "pkg:guix/guix/hello@2.12.1?system=x86_64-linux&target=aarch64-linux-gnu",
+    "pkg:guix/nonguix/linux-firmware@20261019?repository_url=https:%2F%2Fgitlab.com%2Fnonguix%2Fnonguix",
+    "pkg:guix/guix-science/python-scanpy@1.10.2?repository_url=https:%2F%2Fcodeberg.org%2Fguix-science%2Fguix-science.git"
+  ]
+}
