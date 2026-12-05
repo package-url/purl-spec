@@ -1,17 +1,37 @@
 ---
 id: test-schema-changes
 title: PURL test schema v0.2 changes
-sidebar_label: Test schema changes
-hide_table_of_contents: true
+sidebar_label: Test schema v0.2 changes
+hide_table_of_contents: false
 ---
 
 # PURL test schema v0.2 changes
-The PURL test schema was updated to: https://packageurl.org/purl-schemas/purl-test.schema-0.2.json on August 4, 2026. This update includes an automated update to
+The PURL test schema was updated to: https://packageurl.org/purl-schemas/purl-test.schema-0.2.json on December 11, 2026. Version v0.2 is a major upgrade to the PURL test
+schema and test suite
+
+This update includes an automated update to
 all of the PURL test suite files at: `purl-spec/tests/`. See a summary of the
 changes below.
 
-The original PURL test suite files for the [PURL test schema v0.1](https://packageurl.org/schemas/purl-test.schema-0.1.json)
-remain available under [purl-spec v1.0.1](https://github.com/package-url/purl-spec/releases/tag/v1.0.1).
+The original PURL test suite files for the [PURL test schema v0.1](https://packageurl.org/schemas/purl-test.schema-0.1.json) remain available at: [purl-spec v1.0.1](https://github.com/package-url/purl-spec/releases/tag/v1.0.1).
+
+## `purl_test` subschema
+
+### Test case ids
+**Change**: Added `test_case_id` in the `purl_test` subschema. The
+`test_case_id` is an identifier for each test case that is unique within a
+test file. For version 0.2 of the PURL test schema the `test_case_id`
+an optional property for backward compatibility with existing test cases, but
+it will be a required property in the future. The format of the `test_case_id`
+is an alpha prefix of 'specification' or the PURL `type` name followed by a
+numeric string of 3 or more digits.
+
+### Input and expected output properties
+**Change**: Added property definitions for `input` and `expected_output` in
+the `purl_test` subschema to provide consistency for their usage in the
+`allOf` conditional subschema. Previously these properties were defined within
+each condition of the conditional subschema. The `input` or `expected_output`
+can be `anyOf` a string or an object composed of PURL components.
 
 ### Test groups
 **Change**: Renamed
@@ -53,11 +73,9 @@ The key difference is that the `expected_output` from a 'parse' test case is
 an object composed of decoded PURL components and the `expected_output`
 from a 'validate' test case is a PURL string.
 
-
-
-
-
-
-
-
-
+## `allOf` Conditional subschema
+**Change**: Updated the `allOf` conditional subschema to:
+- Add a `title` property for each condition to make it easier to reference
+  each condition.
+- Implement the new property definitions for `input` and `expected_output` in
+  the `purl-test` subschema.

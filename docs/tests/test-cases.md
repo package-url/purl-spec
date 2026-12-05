@@ -60,11 +60,32 @@ This section provides a human-friendly explanation of each test case property
 of the PURL test schema and guidance for how to define useful test cases at
 the property level.
 
-### description
+### `test_case_id`
+The `test_case_id` is an identifer for each test case in a `*-test.json` test
+file. Each such identifier:
+- is unique within that file;
+- has the format: `<specification or type>-nnn`, where
+  - 'specification' is the prefix for test cases in the test file:
+    `tests/spec/specification-test.json`, and
+  - 'type' is the name of a PURL `type` from a file in:`tests/types`;
+ - has a sequential number of at least three digits;
+- is assigned according to the current order of the test cases in that file.
+
+For operational consistency, it is important to ensure that:
+- each new test case is appended at the end of a test file with the next
+  sequential number; and
+- no test_case_id numbers are reused -- if a test case is deleted, there will
+  be a gap.
+
+The `test_case_id` property is optional in PURL test schema v0.2 but it will
+probably be a required `purl_test` property in a future version of the PURL
+test schema.
+
+### `description`
 The test case `description` should succinctly describe the test case scope
 and purpose.
 
-### test_group
+### `test_group`
 There are two PURL `test_groups`:
 - 'required': A test case to demonstrate conformance with ECMA-427 which means
   conformance with:
@@ -79,7 +100,7 @@ The terminology of 'required' vs 'recommended' matches the use of "shall" vs
 "should" from Clause 2 of ECMA-427. A "shall" statement in ECMA-427 means
 'required'; a "should" statement means 'recommended'.
 
-### test_type
+### `test_type`
 There are three PURL `test_types`:
 - 'build': A test case for the function of building a valid PURL output
   string from an input of decoded PURL components. See also [How to build a PURL](https://www.packageurl.org/docs/purl/how-to-build).
@@ -89,14 +110,14 @@ There are three PURL `test_types`:
   string. The input is a PURL string (in valid form or not) and the output
   is a PURL string in valid form.
 
-### input
+### `input`
 - `input` may be a PURL string or an object containing PURL components.
 - `input` does not need to be in valid form, but a test case with
   non-valid input shall fail if the `test_group` is 'required' unless
   there is a "shall" normalization rule in ECMA-427 or in an applicable
   `type` definition.
 
-### expected_output
+### `expected_output`
 `expected output` is either a valid PURL string or an object containing
 a set of decoded PURL components.
 - If `expected_failure` is true, then `expected_output` is null.
@@ -125,14 +146,4 @@ be descriptive without duplicating the test case `description`.
     to document that a PURL `type` is not registered because this means that
     the PURL `type` is effectively unknown across the tools and databases
     that implement PURL.
-
-## PURL test requirements
-
-
-
-
-
-
-
-
 
