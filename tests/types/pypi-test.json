@@ -2,7 +2,8 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
-      "description": "pypi names have special rules and not case sensitive. Roundtrip an input purl to canonical.",
+      "test_case_id": "pypi-001",
+      "description": "pypi names have special rules and are not case sensitive.",
       "test_group": "recommended",
       "test_type": "validate",
       "input": "pkg:PYPI/Django_package@1.11.1.dev1",
@@ -11,7 +12,8 @@
       "expected_message": null
     },
     {
-      "description": "pypi names have special rules and not case sensitive",
+      "test_case_id": "pypi-002",
+      "description": "pypi names have special rules and are not case sensitive.",
       "test_group": "required",
       "test_type": "parse",
       "input": "pkg:PYPI/Django_package@1.11.1.dev1",
@@ -27,7 +29,8 @@
       "expected_message": null
     },
     {
-      "description": "pypi names have special rules and not case sensitive. Roundtrip a canonical input to canonical output.",
+      "test_case_id": "pypi-003",
+      "description": "pypi names have special rules and are not case sensitive.",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:pypi/django-package@1.11.1.dev1",
@@ -36,7 +39,8 @@
       "expected_message": null
     },
     {
-      "description": "pypi names have special rules and not case sensitive",
+      "test_case_id": "pypi-004",
+      "description": "pypi names have special rules and are not case sensitive.",
       "test_group": "required",
       "test_type": "build",
       "input": {
@@ -52,6 +56,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-005",
       "description": "Parse test for PURL type: pypi",
       "test_group": "required",
       "test_type": "parse",
@@ -68,6 +73,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-006",
       "description": "Roundtrip test for PURL type: pypi",
       "test_group": "required",
       "test_type": "validate",
@@ -77,6 +83,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-007",
       "description": "Build test  for PURL type: pypi",
       "test_group": "required",
       "test_type": "build",
@@ -93,6 +100,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-008",
       "description": "Parse test for PURL type: pypi",
       "test_group": "required",
       "test_type": "parse",
@@ -111,6 +119,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-009",
       "description": "Roundtrip test for PURL type: pypi",
       "test_group": "required",
       "test_type": "validate",
@@ -120,6 +129,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-010",
       "description": "Build test  for PURL type: pypi",
       "test_group": "required",
       "test_type": "build",
@@ -138,6 +148,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-011",
       "description": "Parse test for PURL type: pypi",
       "test_group": "required",
       "test_type": "parse",
@@ -156,6 +167,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-012",
       "description": "Roundtrip test for PURL type: pypi",
       "test_group": "required",
       "test_type": "validate",
@@ -165,6 +177,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-013",
       "description": "Build test  for PURL type: pypi",
       "test_group": "required",
       "test_type": "build",
@@ -183,6 +196,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-014",
       "description": "Parse test for PURL type: pypi",
       "test_group": "required",
       "test_type": "parse",
@@ -199,6 +213,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-015",
       "description": "Roundtrip test for PURL type: pypi",
       "test_group": "required",
       "test_type": "validate",
@@ -208,6 +223,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-016",
       "description": "Build test  for PURL type: pypi",
       "test_group": "required",
       "test_type": "build",
@@ -224,6 +240,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "pypi-017",
       "description": "pypi names have normalization rules.",
       "test_group": "required",
       "test_type": "parse",
@@ -240,6 +257,7 @@
       "expected_message": "Applied normalization_rules to convert input string to valid form."
     },
     {
+      "test_case_id": "pypi-018",
       "description": "pypi names have normalization rules.",
       "test_group": "required",
       "test_type": "parse",
@@ -256,6 +274,7 @@
       "expected_message": "Applied normalization_rules to convert input string to valid form."
     },
     {
+      "test_case_id": "pypi-019",
       "description": "pypi names have normalization rules.",
       "test_group": "required",
       "test_type": "parse",
@@ -272,6 +291,7 @@
       "expected_message": "Applied normalization_rules to convert input string to valid form."
     },
     {
+      "test_case_id": "pypi-020",
       "description": "pypi names have normalization rules.",
       "test_group": "required",
       "test_type": "parse",
@@ -282,12 +302,13 @@
         "name": "my-pypi-package",
         "version": "1.11.1.dev1",
         "qualifiers": null,
-        "subpath": "Applied normalization_rules to convert input string to valid form."
+        "subpath": null
       },
       "expected_failure": false,
-      "expected_message": null
+      "expected_message": "Applied normalization_rules to convert input string to valid form."
     },
     {
+      "test_case_id": "pypi-021",
       "description": "pypi names have normalization rules.",
       "test_group": "required",
       "test_type": "build",
@@ -297,13 +318,14 @@
         "name": "My.PyPI_.--._Package",
         "version": "1.11.1.dev1",
         "qualifiers": null,
-        "subpath": "Applied normalization_rules to convert input string to valid form."
+        "subpath": null
       },
       "expected_output": "pkg:pypi/my-pypi-package@1.11.1.dev1",
       "expected_failure": false,
       "expected_message": "Applied normalization_rules to convert input string to valid form."
     },
     {
+      "test_case_id": "pypi-022",
       "description": "pypi names have normalization rules. Normalize input purl to valid form.",
       "test_group": "required",
       "test_type": "validate",

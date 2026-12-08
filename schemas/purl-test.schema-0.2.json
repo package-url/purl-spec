@@ -79,6 +79,17 @@
         "input"
       ],
       "properties": {
+        "test_case_id": {
+          "title": "Test case identifier",
+          "description": "An identifer for each test case in a *-test.json test file, unique within that file, with the form <test-level/type>-nnn, where <test-level/type> is the name of the test file followed by a sequential number of at least three digits, assigned according to the current order of the test cases in that test file.",
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9.-]*-[0-9]{3,}$",
+          "examples": [
+            "pypi-001",
+            "vscode-extension-007"
+          ],
+          "$comment": "Uniqueness, sequential numbering, ordering and non-reuse of test_case_id values are intended to be enforced by CI checks, not by this schema."
+        },
         "description": {
           "title": "Test description",
           "description": "A description for this test.",
@@ -107,10 +118,37 @@
             "validate"
           ],
           "meta:enum": {
-            "build": "A test to build a canonical PURL output string from an input of decoded PURL components.",
+            "build": "A test to build a valid PURL output string from an input of decoded PURL components.",
             "parse": "A test to parse a PURL input string into a set of decoded components.",
-            "validate": "A test to validate whether a PURL input string is in canonical form."
+            "validate": "A test to validate whether a PURL input string is in valid form."
           }
+        },
+        "input": {
+          "title": "Input test PURL",
+          "description": "A PURL string, or object of decoded PURL components, to use as a test input (valid or not).",
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "$ref": "#/definitions/purl_components"
+            }
+          ]
+        },
+        "expected_output": {
+          "title": "Output test PURL",
+          "description": "Test output in the format of a valid PURL string, or an object of decoded PURL components, unless expected_failure is true.",
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "$ref": "#/definitions/purl_components"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "expected_failure": {
           "title": "Expected failure",
@@ -130,40 +168,7 @@
       },
       "allOf": [
         {
-          "if": {
-            "properties": {
-              "test_type": {
-                "const": "parse"
-              },
-              "expected_failure": {
-                "const": false
-              }
-            },
-            "required": [
-              "test_type",
-              "expected_failure"
-            ]
-          },
-          "then": {
-            "properties": {
-              "input": {
-                "title": "Input test PURL",
-                "description": "A PURL string to use as a test input (canonical or not).",
-                "type": "string"
-              },
-              "expected_output": {
-                "title": "Expected output decoded PURL components",
-                "description": "Test output as an object of decoded PURL components, unless expected_failure is true.",
-                "$ref": "#/definitions/purl_components"
-              }
-            },
-            "required": [
-              "input",
-              "expected_output"
-            ]
-          }
-        },
-        {
+          "title": "build-success",
           "if": {
             "properties": {
               "test_type": {
@@ -185,39 +190,18 @@
                 "description": "Test input as an object of decoded PURL components, unless expected_failure=true.",
                 "$ref": "#/definitions/purl_components"
               },
-              "expected_output": {
-                "title": "Expected canonical PURL",
-                "description": "Test output in the format of a canonical PURL string.",
-                "type": "string"
-              }
-            },
-            "required": [
-              "input",
-              "expected_output"
-            ]
-          }
-        },
-        {
-          "if": {
-            "properties": {
-              "test_type": {
-                "const": "validate"
-              }
-            },
-            "required": [
-              "test_type"
-            ]
-          },
-          "then": {
-            "properties": {
-              "input": {
-                "title": "Input test PURL",
-                "description": "A PURL string to use as a test input (canonical or not).",
-                "type": "string"
+              "expected_message": {
+                "title": "Expected test message",
+                "description": "Optional message describing required normalization of an input.",
+                "default": null,
+                "type": [
+                  "string",
+                  "null"
+                ]
               },
               "expected_output": {
-                "title": "Expected canonical PURL",
-                "description": "Test output in the format of a canonical PURL string.",
+                "title": "Expected valid PURL",
+                "description": "Test output in the format of a valid PURL string.",
                 "type": "string"
               }
             },
@@ -228,13 +212,14 @@
           }
         },
         {
+          "title": "parse-success",
           "if": {
             "properties": {
               "test_type": {
                 "const": "parse"
               },
               "expected_failure": {
-                "const": true
+                "const": false
               }
             },
             "required": [
@@ -246,17 +231,76 @@
             "properties": {
               "input": {
                 "title": "Input test PURL",
-                "description": "A PURL string to use as a test input (canonical or not).",
+                "description": "A PURL string to use as a test input (valid or not).",
+                "type": "string"
+              },
+              "expected_message": {
+                "title": "Expected test message",
+                "description": "Optional message describing required normalization of an input.",
+                "default": null,
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "expected_output": {
+                "title": "Expected output decoded PURL components",
+                "description": "Test output as an object of decoded PURL components, unless expected_failure is true.",
+                "$ref": "#/definitions/purl_components"
+              }
+            },
+            "required": [
+              "input",
+              "expected_output"
+            ]
+          }
+        },
+        {
+          "title": "validate-success",
+          "if": {
+            "properties": {
+              "test_type": {
+                "const": "validate"
+              },
+              "expected_failure": {
+                "const": false
+              }
+            },
+            "required": [
+              "test_type",
+              "expected_failure"
+            ]
+          },
+          "then": {
+            "properties": {
+              "input": {
+                "title": "Input test PURL",
+                "description": "A PURL string to use as a test input (valid or not).",
+                "type": "string"
+              },
+              "expected_message": {
+                "title": "Expected test message",
+                "description": "Optional message describing required normalization of an input.",
+                "default": null,
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "expected_output": {
+                "title": "Expected valid PURL",
+                "description": "Test output in the format of a valid PURL string.",
                 "type": "string"
               }
             },
             "required": [
               "input",
-              "expected_message"
+              "expected_output"
             ]
           }
         },
         {
+          "title": "build-failure",
           "if": {
             "properties": {
               "test_type": {
@@ -277,6 +321,81 @@
                 "title": "Expected input of  decoded PURL components",
                 "description": "Test input as an object of decoded PURL components, unless expected_failure=true.",
                 "$ref": "#/definitions/purl_components"
+              },
+              "expected_message": {
+                "title": "Expected test message",
+                "description": "The reason why a test failed or another message about the test result.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "input",
+              "expected_message"
+            ]
+          }
+        },
+        {
+          "title": "parse-failure",
+          "if": {
+            "properties": {
+              "test_type": {
+                "const": "parse"
+              },
+              "expected_failure": {
+                "const": true
+              }
+            },
+            "required": [
+              "test_type",
+              "expected_failure"
+            ]
+          },
+          "then": {
+            "properties": {
+              "input": {
+                "title": "Input test PURL",
+                "description": "A PURL string to use as a test input (valid or not).",
+                "type": "string"
+              },
+              "expected_message": {
+                "title": "Expected test message",
+                "description": "The reason why a test failed or another message about the test result.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "input",
+              "expected_message"
+            ]
+          }
+        },
+        {
+          "title": "validate-failure",
+          "if": {
+            "properties": {
+              "test_type": {
+                "const": "validate"
+              },
+              "expected_failure": {
+                "const": true
+              }
+            },
+            "required": [
+              "test_type",
+              "expected_failure"
+            ]
+          },
+          "then": {
+            "properties": {
+              "input": {
+                "title": "Input test PURL",
+                "description": "A PURL string to use as a test input (valid or not).",
+                "type": "string"
+              },
+              "expected_message": {
+                "title": "Expected test message",
+                "description": "The reason why a test failed or another message about the test result.",
+                "type": "string"
               }
             },
             "required": [

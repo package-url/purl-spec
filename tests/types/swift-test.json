@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "swift-001",
       "description": "valid swift purl. Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -11,6 +12,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "swift-002",
       "description": "valid swift purl",
       "test_group": "required",
       "test_type": "parse",
@@ -27,6 +29,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "swift-003",
       "description": "valid swift purl. Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -36,6 +39,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "swift-004",
       "description": "valid swift purl",
       "test_group": "required",
       "test_type": "build",
@@ -52,6 +56,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "swift-005",
       "description": "invalid swift purl without namespace",
       "test_group": "required",
       "test_type": "parse",
@@ -61,6 +66,7 @@
       "expected_message": "Should fail to parse a PURL from invalid purl input"
     },
     {
+      "test_case_id": "swift-006",
       "description": "invalid swift purl without namespace",
       "test_group": "required",
       "test_type": "parse",
@@ -70,6 +76,7 @@
       "expected_message": "Should fail to parse a PURL from invalid canonical purl input"
     },
     {
+      "test_case_id": "swift-007",
       "description": "invalid swift purl without namespace",
       "test_group": "required",
       "test_type": "build",
@@ -86,6 +93,7 @@
       "expected_message": "Should fail to build a PURL from invalid input components"
     },
     {
+      "test_case_id": "swift-008",
       "description": "invalid swift purl without name",
       "test_group": "required",
       "test_type": "parse",
@@ -95,6 +103,7 @@
       "expected_message": "Should fail to parse a PURL from invalid purl input"
     },
     {
+      "test_case_id": "swift-009",
       "description": "invalid swift purl without name",
       "test_group": "required",
       "test_type": "parse",
@@ -104,6 +113,7 @@
       "expected_message": "Should fail to parse a PURL from invalid canonical purl input"
     },
     {
+      "test_case_id": "swift-010",
       "description": "invalid swift purl without name",
       "test_group": "required",
       "test_type": "build",
@@ -120,6 +130,7 @@
       "expected_message": "Should fail to build a PURL from invalid input components"
     },
     {
+      "test_case_id": "swift-011",
       "description": "Parse test for PURL type: swift",
       "test_group": "required",
       "test_type": "parse",
@@ -136,6 +147,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "swift-012",
       "description": "Roundtrip test for PURL type: swift",
       "test_group": "required",
       "test_type": "validate",
@@ -145,6 +157,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "swift-013",
       "description": "Build test  for PURL type: swift",
       "test_group": "required",
       "test_type": "build",
@@ -161,6 +174,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "swift-014",
       "description": "Parse test for PURL type: swift",
       "test_group": "required",
       "test_type": "parse",
@@ -177,6 +191,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "swift-015",
       "description": "Roundtrip test for PURL type: swift",
       "test_group": "required",
       "test_type": "validate",
@@ -186,6 +201,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "swift-016",
       "description": "Build test  for PURL type: swift",
       "test_group": "required",
       "test_type": "build",

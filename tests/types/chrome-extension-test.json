@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "chrome-extension-001",
       "description": "valid chrome purl (version: full)",
       "test_group": "required",
       "test_type": "validate",
@@ -11,6 +12,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "chrome-extension-002",
       "description": "valid chrome purl (version: short)",
       "test_group": "required",
       "test_type": "validate",
@@ -20,6 +22,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "chrome-extension-003",
       "description": "valid chrome purl (version: missing)",
       "test_group": "required",
       "test_type": "validate",
@@ -29,6 +32,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "chrome-extension-004",
       "description": "invalid chrome purl (name: invalid characters)",
       "test_group": "required",
       "test_type": "parse",
@@ -38,6 +42,7 @@
       "expected_message": "permitted_characters"
     },
     {
+      "test_case_id": "chrome-extension-005",
       "description": "invalid chrome purl (name: wrong length)",
       "test_group": "required",
       "test_type": "parse",
@@ -47,6 +52,7 @@
       "expected_message": "permitted_characters"
     },
     {
+      "test_case_id": "chrome-extension-006",
       "description": "invalid chrome purl (version: too many segments)",
       "test_group": "required",
       "test_type": "parse",
@@ -56,6 +62,7 @@
       "expected_message": "permitted_characters"
     },
     {
+      "test_case_id": "chrome-extension-007",
       "description": "invalid chrome purl (version: invalid characters)",
       "test_group": "required",
       "test_type": "parse",

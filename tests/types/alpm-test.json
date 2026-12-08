@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "alpm-001",
       "description": "Parse test for PURL type: alpm",
       "test_group": "required",
       "test_type": "parse",
@@ -20,6 +21,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "alpm-002",
       "description": "Roundtrip test for PURL type: alpm",
       "test_group": "required",
       "test_type": "validate",
@@ -29,6 +31,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "alpm-003",
       "description": "Build test  for PURL type: alpm",
       "test_group": "required",
       "test_type": "build",
@@ -47,6 +50,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "alpm-004",
       "description": "Parse test for PURL type: alpm",
       "test_group": "required",
       "test_type": "parse",
@@ -65,6 +69,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "alpm-005",
       "description": "Roundtrip test for PURL type: alpm",
       "test_group": "required",
       "test_type": "validate",
@@ -74,6 +79,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "alpm-006",
       "description": "Build test  for PURL type: alpm",
       "test_group": "required",
       "test_type": "build",
@@ -92,6 +98,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "alpm-007",
       "description": "Parse test for PURL type: alpm",
       "test_group": "required",
       "test_type": "parse",
@@ -110,6 +117,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "alpm-008",
       "description": "Roundtrip test for PURL type: alpm",
       "test_group": "required",
       "test_type": "validate",
@@ -119,6 +127,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "alpm-009",
       "description": "Build test  for PURL type: alpm",
       "test_group": "required",
       "test_type": "build",

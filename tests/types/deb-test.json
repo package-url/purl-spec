@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "deb-001",
       "description": "debian can use qualifiers. Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -11,6 +12,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-002",
       "description": "debian can use qualifiers",
       "test_group": "required",
       "test_type": "parse",
@@ -30,6 +32,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-003",
       "description": "debian can use qualifiers. Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -39,6 +42,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-004",
       "description": "debian can use qualifiers",
       "test_group": "required",
       "test_type": "build",
@@ -58,6 +62,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-005",
       "description": "Parse test for PURL type: deb",
       "test_group": "required",
       "test_type": "parse",
@@ -77,6 +82,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-006",
       "description": "Roundtrip test for PURL type: deb",
       "test_group": "required",
       "test_type": "validate",
@@ -86,6 +92,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-007",
       "description": "Build test  for PURL type: deb",
       "test_group": "required",
       "test_type": "build",
@@ -105,6 +112,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-008",
       "description": "Parse test for PURL type: deb",
       "test_group": "required",
       "test_type": "parse",
@@ -124,6 +132,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-009",
       "description": "Roundtrip test for PURL type: deb",
       "test_group": "required",
       "test_type": "validate",
@@ -133,6 +142,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-010",
       "description": "Build test  for PURL type: deb",
       "test_group": "required",
       "test_type": "build",
@@ -152,6 +162,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-011",
       "description": "Parse test for PURL type: deb",
       "test_group": "required",
       "test_type": "parse",
@@ -170,6 +181,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-012",
       "description": "Roundtrip test for PURL type: deb",
       "test_group": "required",
       "test_type": "validate",
@@ -179,6 +191,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-013",
       "description": "Build test  for PURL type: deb",
       "test_group": "required",
       "test_type": "build",
@@ -197,6 +210,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-014",
       "description": "Parse test for PURL type: deb",
       "test_group": "required",
       "test_type": "parse",
@@ -215,6 +229,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-015",
       "description": "Roundtrip test for PURL type: deb",
       "test_group": "required",
       "test_type": "validate",
@@ -224,6 +239,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-016",
       "description": "Build test  for PURL type: deb",
       "test_group": "required",
       "test_type": "build",
@@ -242,6 +258,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-017",
       "description": "Parse test for PURL type: deb",
       "test_group": "required",
       "test_type": "parse",
@@ -260,6 +277,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-018",
       "description": "Roundtrip test for PURL type: deb",
       "test_group": "required",
       "test_type": "validate",
@@ -269,6 +287,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "deb-019",
       "description": "Build test  for PURL type: deb",
       "test_group": "required",
       "test_type": "build",

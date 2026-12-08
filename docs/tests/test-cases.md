@@ -22,6 +22,7 @@ Each test case is in JSON format with following basic structure:
 
 | **Property**     | **Format** | **Description**                     |
 | ---------------- | ---------- | --------------------------------------------------------------------- |
+| test_case_id     | string     | An identifer for each test case in a *.json test file.          |
 | description      | string     |     |
 | test_group       | string     | 'required' or 'recommended'         |
 | test_type        | string     | 'build', 'parse', or 'validate'     |
@@ -147,3 +148,4 @@ be descriptive without duplicating the test case `description`.
     the PURL `type` is effectively unknown across the tools and databases
     that implement PURL.
 
+##
