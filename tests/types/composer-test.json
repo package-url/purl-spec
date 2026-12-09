@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "composer-001",
       "description": "valid packagist purl",
       "test_group": "required",
       "test_type": "validate",
@@ -11,6 +12,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "composer-002",
       "description": "valid packagist purl",
       "test_group": "required",
       "test_type": "parse",
@@ -27,6 +29,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "composer-003",
       "description": "composer names are not case sensitive. Roundtrip an input purl to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -36,6 +39,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "composer-004",
       "description": "composer names are not case sensitive",
       "test_group": "required",
       "test_type": "parse",
@@ -52,6 +56,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "composer-005",
       "description": "composer names are not case sensitive. Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -61,6 +66,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "composer-006",
       "description": "composer names are not case sensitive",
       "test_group": "required",
       "test_type": "build",
@@ -77,6 +83,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "composer-007",
       "description": "Parse test for PURL type: composer",
       "test_group": "required",
       "test_type": "parse",
@@ -93,6 +100,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "composer-008",
       "description": "Roundtrip test for PURL type: composer",
       "test_group": "required",
       "test_type": "validate",
@@ -102,6 +110,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "composer-009",
       "description": "Build test  for PURL type: composer",
       "test_group": "required",
       "test_type": "build",

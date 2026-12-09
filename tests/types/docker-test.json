@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "docker-001",
       "description": "docker uses qualifiers and hash image id as versions. Roundtrip an input purl wrongly percent encoded to canonical.",
       "test_group": "recommended",
       "test_type": "validate",
@@ -11,6 +12,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-002",
       "description": "docker uses qualifiers and hash image id as versions",
       "test_group": "required",
       "test_type": "parse",
@@ -29,6 +31,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-003",
       "description": "docker uses qualifiers and hash image id as versions. Roundtrip a canonical input to canonical output.",
       "test_group": "required",
       "test_type": "validate",
@@ -38,6 +41,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-004",
       "description": "docker uses qualifiers and hash image id as versions",
       "test_group": "required",
       "test_type": "build",
@@ -56,6 +60,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-005",
       "description": "Parse test for PURL type: docker",
       "test_group": "required",
       "test_type": "parse",
@@ -72,6 +77,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-006",
       "description": "Roundtrip test for PURL type: docker",
       "test_group": "required",
       "test_type": "validate",
@@ -81,6 +87,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-007",
       "description": "Build test  for PURL type: docker",
       "test_group": "required",
       "test_type": "build",
@@ -97,6 +104,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-008",
       "description": "Parse test for PURL type: docker",
       "test_group": "required",
       "test_type": "parse",
@@ -113,6 +121,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-009",
       "description": "Roundtrip test for PURL type: docker",
       "test_group": "required",
       "test_type": "validate",
@@ -122,6 +131,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-010",
       "description": "Build test  for PURL type: docker",
       "test_group": "required",
       "test_type": "build",
@@ -138,6 +148,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-011",
       "description": "Parse test for PURL type: docker",
       "test_group": "required",
       "test_type": "parse",
@@ -156,6 +167,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-012",
       "description": "Roundtrip test for PURL type: docker",
       "test_group": "required",
       "test_type": "validate",
@@ -165,6 +177,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "docker-013",
       "description": "Build test  for PURL type: docker",
       "test_group": "required",
       "test_type": "build",

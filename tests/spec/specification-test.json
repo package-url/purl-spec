@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "specification-001",
       "description": "a scheme is always required",
       "test_group": "required",
       "test_type": "parse",
@@ -11,6 +12,7 @@
       "expected_message": "Should fail to parse a PURL from invalid purl input"
     },
     {
+      "test_case_id": "specification-002",
       "description": "a scheme is always required",
       "test_group": "required",
       "test_type": "parse",
@@ -20,6 +22,7 @@
       "expected_message": "Should fail to parse a PURL from invalid canonical purl input"
     },
     {
+      "test_case_id": "specification-003",
       "description": "a type is always required",
       "test_group": "required",
       "test_type": "parse",
@@ -29,6 +32,7 @@
       "expected_message": "Should fail to parse a PURL from invalid purl input"
     },
     {
+      "test_case_id": "specification-004",
       "description": "a type is always required",
       "test_group": "required",
       "test_type": "parse",
@@ -38,6 +42,7 @@
       "expected_message": "Should fail to parse a PURL from invalid canonical purl input"
     },
     {
+      "test_case_id": "specification-005",
       "description": "a type is always required",
       "test_group": "required",
       "test_type": "build",
@@ -54,6 +59,7 @@
       "expected_message": "Should fail to build a PURL from invalid input components"
     },
     {
+      "test_case_id": "specification-006",
       "description": "check for invalid character in type",
       "test_group": "required",
       "test_type": "parse",
@@ -63,6 +69,7 @@
       "expected_message": "Should fail to parse a PURL from invalid purl input"
     },
     {
+      "test_case_id": "specification-007",
       "description": "check for null type",
       "test_group": "required",
       "test_type": "build",
@@ -79,6 +86,7 @@
       "expected_message": "Should fail to build a PURL from null type"
     },
     {
+      "test_case_id": "specification-008",
       "description": "check for type that starts with number",
       "test_group": "required",
       "test_type": "parse",
@@ -88,6 +96,7 @@
       "expected_message": "Should fail to parse a PURL from invalid purl type (cannot start with number)"
     },
     {
+      "test_case_id": "specification-009",
       "description": "check for type that starts with number",
       "test_group": "required",
       "test_type": "build",
@@ -104,6 +113,7 @@
       "expected_message": "Should fail to build a PURL from invalid input components"
     },
     {
+      "test_case_id": "specification-010",
       "description": "check for colon in type",
       "test_group": "required",
       "test_type": "parse",
@@ -113,6 +123,7 @@
       "expected_message": "Should fail to parse a PURL from invalid purl input"
     },
     {
+      "test_case_id": "specification-011",
       "description": "check for colon in type",
       "test_group": "required",
       "test_type": "build",
@@ -129,6 +140,7 @@
       "expected_message": "Should fail to build a PURL from invalid input components"
     },
     {
+      "test_case_id": "specification-012",
       "description": "checks for invalid qualifier keys",
       "test_group": "required",
       "test_type": "parse",
@@ -138,6 +150,7 @@
       "expected_message": "Should fail to parse a PURL from invalid purl input"
     },
     {
+      "test_case_id": "specification-013",
       "description": "checks for invalid qualifier keys",
       "test_group": "required",
       "test_type": "build",
@@ -156,6 +169,7 @@
       "expected_message": "Should fail to build a PURL from invalid input components"
     },
     {
+      "test_case_id": "specification-014",
       "description": "a name is required",
       "test_group": "required",
       "test_type": "parse",
@@ -165,6 +179,7 @@
       "expected_message": "Should fail to parse a PURL from invalid purl input"
     },
     {
+      "test_case_id": "specification-015",
       "description": "a name is required",
       "test_group": "required",
       "test_type": "build",
@@ -181,6 +196,7 @@
       "expected_message": "Should fail to build a PURL from invalid input components"
     },
     {
+      "test_case_id": "specification-016",
       "description": "invalid encoded colon : between scheme and type",
       "test_group": "required",
       "test_type": "parse",
@@ -190,6 +206,7 @@
       "expected_message": "Should fail to parse a PURL from invalid purl input"
     },
     {
+      "test_case_id": "specification-017",
       "description": "Build with multiple checksum",
       "test_group": "required",
       "test_type": "build",
@@ -208,6 +225,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "specification-018",
       "description": "Roundtrip with multiple checksum",
       "test_group": "required",
       "test_type": "validate",
