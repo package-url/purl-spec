@@ -9,14 +9,14 @@
     "note": "There is no default package repository, this is implied in the namespace using the go get command conventions. In practice the Go module proxy acts as a public default repository."
   },
   "namespace_definition": {
-    "requirement": "required",
+    "requirement": "optional",
     "case_sensitive": true,
-    "note": "The namespace is the Go module path as declared in go.mod, without its last path segment, with its casing preserved. For example, pkg:golang/github.com/Microsoft/go-winio@v0.6.2 has the namespace github.com/Microsoft and the name go-winio."
+    "note": "The namespace is the Go module path as declared in go.mod, without its last path segment, with its casing preserved. It is empty for module paths that have a single segment, such as scenery.sh. For example, pkg:golang/github.com/Microsoft/go-winio@v0.6.2 has the namespace github.com/Microsoft and the name go-winio."
   },
   "name_definition": {
     "requirement": "required",
     "case_sensitive": true,
-    "note": "The name is the last path segment of the Go module path as declared in go.mod, with its casing preserved."
+    "note": "The name is the last path segment of the Go module path as declared in go.mod, with its casing preserved. For a module path ending in a major version suffix such as /v2, the name is that suffix (e.g. v2), as the path is split purely on its last segment."
   },
   "subpath_definition": {
     "requirement": "optional",
@@ -31,6 +31,7 @@
     "pkg:golang/github.com/gorilla/context@v1.1.1",
     "pkg:golang/google.golang.org/genproto#googleapis/api/annotations",
     "pkg:golang/golang.org/x/text@v0.0.0-20170915032832-14c0d48ead0c#collate",
-    "pkg:golang/github.com/Microsoft/go-winio@v0.6.2"
+    "pkg:golang/github.com/Microsoft/go-winio@v0.6.2",
+    "pkg:golang/scenery.sh@v1.0.0"
   ]
 }
