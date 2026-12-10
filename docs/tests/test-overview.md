@@ -37,10 +37,10 @@ which covers the structure of a PURL and:
    - permitted and separator characters,
    - character encoding and case folding, and
    - rules for each PURL component.
-- [6 Package-URL Type Definition Schema](https://ecma-tc54.github.io/ECMA-427/sec-purl-type-schema), which covers the definition of a PURL `type`, but not
+- [6 Package-URL Type Definition Schema](https://ecma-tc54.github.io/ECMA-427/#sec-purl-type-schema), which covers the definition of a PURL `type`, but not
   the data for each PURL `type` because that data is evolving as new PURL
-  `types`  Conformance with the PURL Standard requires conformance with the
-  currently registered PURL `type` definitions.
+  `types` are registered. Conformance with the PURL Standard requires
+  conformance with the set of currently registered PURL `type` definitions.
 
 Other PURL documentation such as "How to build a PURL" or "How to parse a
 PURL" is part of the specification, but not part of the PURL Standard for
