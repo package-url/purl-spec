@@ -77,5 +77,5 @@ from a 'validate' test case is a PURL string.
 **Change**: Updated the `allOf` conditional subschema to:
 - Add a `title` property for each condition to make it easier to reference
   each condition.
-- Implement the new property definitions for `input` and `expected_output` in
+- Implement new property definitions for `input` and `expected_output` in
   the `purl-test` subschema.

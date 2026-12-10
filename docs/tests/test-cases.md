@@ -147,5 +147,3 @@ be descriptive without duplicating the test case `description`.
     to document that a PURL `type` is not registered because this means that
     the PURL `type` is effectively unknown across the tools and databases
     that implement PURL.
-
-##

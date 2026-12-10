@@ -90,13 +90,13 @@ expandable dynamic sections and tabbed sections for conditional subschemas.
 
 The PURL test schema has two primary subschemas:
 
-- `purl_test` defines the elements of a PURL test case. See *link to test-cases.md*
-  for an explanation of each test case property.
+- `purl_test` defines the elements of a PURL test case. See the "Test cases"
+  page for an explanation of each test case property.
 
 - `allOf` is a conditional subschema that defines the input and output(s) for
   six test case conditions:
 
-| condition  | input   | expected_output  | expected_message                    |
+| condition  | input   | expected_output  | expected_message                     |
 | ---------------- | ------------------------- | ------------------------------- | ----------------------------------- |
 | build-success    | object of PURL components | valid PURL string               | describes any normalization applied |
 | parse-success    | PURL string               | object of valid PURL components | describes any normalization applied |
