@@ -1,5 +1,5 @@
 {
-  "$schema": "https://packageurl.org/schemas/purl-type-definition.schema-1.1.json",
+  "$schema": "https://packageurl.org/purl-schemas/purl-type-definition.schema-1.1.json",
   "$id": "https://packageurl.org/purl-types/virtual-definition.json",
   "type": "virtual",
   "type_name": "Virtual package",
