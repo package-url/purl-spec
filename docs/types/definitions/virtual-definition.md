@@ -5,7 +5,7 @@ Do not manually edit this file. Edit the JSON type definition instead. -->
 
 - **Type Name:** Virtual package
 - **Description:** Virtual packages represent abstract requirements that can be satisfied by one or more concrete packages
-- **Schema ID:** `https://packageurl.org/types/virtual-definition.json`
+- **Schema ID:** `https://packageurl.org/purl-types/virtual-definition.json`
 
 ## PURL Syntax
 
@@ -26,9 +26,9 @@ The structure of a PURL for this package type is:
 
 - **Requirement:** Required
 - **Normalization rules:**
-  - All compiler languages and interfaces shall be lowercased
+  - All compiler languages and interfaces shall be lowercase
   - Spaces shall be converted into dashes
-  - Any other symbols that would need to be percent encoded shall be spelt out and prefixed with a dash
+  - Any other symbols that need to be percent encoded shall be spelt out and prefixed with a dash
 - **Native Label:** name
 - **Note:** If namespace is 'compiler', the name shall be a normalized programming language identifier. Any of the top-level keys in the [Linguist index](https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml), or their aliases, whose 'type' field is 'programming', are considered valid once normalized. For standardized language extensions or compiler plugins, consider using the syntax '<language-identifier>-ext-<extension-name>'. For 'interface', the name must refer to the normalized standard identifier, not any of its implementations (e.g. 'blas' instead of OpenBLAS).
 
