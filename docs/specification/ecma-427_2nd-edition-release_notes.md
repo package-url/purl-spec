@@ -92,7 +92,7 @@ The changes are:
       report a warning that the PURL `type` is not registered.
 
     _NB: The current PURL `type` definition files for `purl-type-definition.schema-1.0.json`
-    are located https://www.packageurl.org/purl-types/. These PURL `type`
+    are located at: https://www.packageurl.org/purl-types/. These PURL `type`
     definition files were automatically upgraded to match `purl-type-definition.schema-1.1.json`.
 
 - There were also other editorial improvements.
