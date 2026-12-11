@@ -12,7 +12,7 @@ Standard as follows:
 - Annex C (informative) ABNF Grammar
 - Bibliography
 
-There are also many editorial changes to update the Standard to Ecma style.
+There were also many editorial changes to update the Standard to Ecma style.
 
 ## Clause 3 Normative References
 The change adds 2 new references related to the new ABNF Grammar in Annex
@@ -91,12 +91,11 @@ The changes are:
       in this Clause of the Standard. In this case an implementation should
       report a warning that the PURL `type` is not registered.
 
-    _NB: The current PURL `type` definition files for `purl-type-definition.schema-1.0.json` are located https://www.packageurl.org/purl-types/. The currently
-    registered PURL `type` definition files will be automatically upgraded to
-    `purl-type-definition.schema-1.0.json`_ after TC54 approval of the ECMA-
-    427 2nd Edition._
+    _NB: The current PURL `type` definition files for `purl-type-definition.schema-1.0.json`
+    are located at: https://www.packageurl.org/purl-types/. These PURL `type`
+    definition files were automatically upgraded to match `purl-type-definition.schema-1.1.json`.
 
-- Also made some editorial improvements.
+- There were also other editorial improvements.
 
 ## Clause 6 Package-URL Type Definition Schema
 ECMA-427 2nd Edition implements `purl-type-definition.schema-1.1.json` as an
@@ -148,7 +147,7 @@ The changes are:
     PURL `type` but not present in a subject PURL.
 
 ## Annex A (normative) PURL Type Definition
-The changes are to update the JSON file text to match `purl-type-definition.schema-1.1.json`.
+The changes were to update the JSON file text to match `purl-type-definition.schema-1.1.json`.
 
 ## Annex B (informative) Recommended Qualifiers
 Annex B is a new informative Annex that documents the recommended definitions
