@@ -124,12 +124,12 @@ a set of decoded PURL components.
 - If `expected_failure` is true, then `expected_output` is null.
 - If `expected_failure` is false, then `expected_output` is required.
 
-### expected_failure
+### `expected_failure`
 `expected_failure` is true if the test `input` is expected to fail
 according to the function defined by the `test_type` ('build', 'parse' or
 'validate').
 
-### expected_message
+### `expected_message`
 `expected-message` documents either the reason that a test case results in a
 failure or provides information about the result of the test case. It should
 be descriptive without duplicating the test case `description`.
