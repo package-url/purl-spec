@@ -1,3 +1,10 @@
+---
+id: ecma-427_2nd-edition-release_notes
+title: ECMA-427 2nd Edition Release Notes
+sidebar_label: ECMA-427 2nd Edition Release Notes
+hide_table_of_contents: false
+---
+
 # ECMA-427 2nd Edition Release notes
 
 ## Summary
