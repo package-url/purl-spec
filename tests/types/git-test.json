@@ -6,7 +6,7 @@
       "description": "git namespace and name should be lowercased. Validate an input purl.",
       "test_group": "recommended",
       "test_type": "validate",
-      "input": "pkg:git/github.com/Package-url%2Fpurl-Spec@244fd47e07d1004f0aed9c",
+      "input": "pkg:git/github.com/Package-url/purl-Spec@244fd47e07d1004f0aed9c",
       "expected_output": "pkg:git/github.com/package-url%2Fpurl-spec@244fd47e07d1004f0aed9c",
       "expected_failure": false,
       "expected_message": null
@@ -16,7 +16,7 @@
       "description": "Parse test for PURL type: git",
       "test_group": "required",
       "test_type": "parse",
-      "input": "pkg:git/codeberg.org/forgejo%2Fforgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0",
+      "input": "pkg:git/codeberg.org/forgejo/forgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0",
       "expected_output": {
         "type": "git",
         "namespace": "codeberg.org",
@@ -33,7 +33,7 @@
       "description": "Validate test for PURL type: git",
       "test_group": "required",
       "test_type": "validate",
-      "input": "pkg:git/codeberg.org/forgejo%2Fforgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0",
+      "input": "pkg:git/codeberg.org/forgejo/forgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0",
       "expected_output": "pkg:git/codeberg.org/forgejo%2Fforgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0",
       "expected_failure": false,
       "expected_message": null
@@ -46,7 +46,7 @@
       "input": {
         "type": "git",
         "namespace": "codeberg.org",
-        "name": "forgejo%2Fforgejo",
+        "name": "forgejo/forgejo",
         "version": "a72d2c07cfca03b55371089de6aa230d8c951fa0",
         "qualifiers": null,
         "subpath": null
@@ -60,7 +60,7 @@
       "description": "Parse test for PURL type: git",
       "test_group": "required",
       "test_type": "parse",
-      "input": "pkg:git/codeberg.org/forgejo%2Fforgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0#options/locale_readme.md",
+      "input": "pkg:git/codeberg.org/forgejo/forgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0#options/locale_readme.md",
       "expected_output": {
         "type": "git",
         "namespace": "codeberg.org",
@@ -77,7 +77,7 @@
       "description": "Validate test for PURL type: git",
       "test_group": "required",
       "test_type": "validate",
-      "input": "pkg:git/codeberg.org/forgejo%2Fforgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0#options/locale_readme.md",
+      "input": "pkg:git/codeberg.org/forgejo/forgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0#options/locale_readme.md",
       "expected_output": "pkg:git/codeberg.org/forgejo%2Fforgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0#options/locale_readme.md",
       "expected_failure": false,
       "expected_message": null
@@ -90,7 +90,7 @@
       "input": {
         "type": "git",
         "namespace": "codeberg.org",
-        "name": "forgejo%2Fforgejo",
+        "name": "forgejo/forgejo",
         "version": "a72d2c07cfca03b55371089de6aa230d8c951fa0",
         "qualifiers": null,
         "subpath": "options/locale_readme.md"
