@@ -17,9 +17,7 @@ from pathlib import Path
 
 
 def main():
-    parser = argparse.ArgumentParser(
-        description="Write all test_case_id values to a text file."
-    )
+    parser = argparse.ArgumentParser(description="Write all test_case_id values to a text file.")
 
     parser.add_argument(
         "tests_dir",
