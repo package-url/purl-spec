@@ -73,6 +73,7 @@
       "description": "A PURL test case with input and expected output.",
       "type": "object",
       "required": [
+        "test_case_id",
         "description",
         "test_group",
         "test_type",
