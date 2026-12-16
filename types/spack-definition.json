@@ -24,7 +24,7 @@
   "qualifiers_definition": [
     {
       "key": "daghash",
-      "requirement": "optional",
+      "requirement": "recommended",
       "description": "The spack hash of the installation as given by 'spack find -l'"
     }
   ],
