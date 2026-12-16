@@ -3,6 +3,7 @@
   "tests": [
     {
       "description": "Test with all schema elements",
+      "test_case_id": "spack-001",
       "test_group": "required",
       "test_type": "parse",
       "input": "pkg:spack/builtin/zlib@1.3.2?daghash=u463uoum2lujbc2ug4fpbersp4jev2yl",
@@ -20,6 +21,7 @@
     },
     {
       "description": "Test with no daghash",
+      "test_case_id": "spack-002",
       "test_group": "required",
       "test_type": "parse",
       "input": "pkg:spack/builtin/zlib@1.3.2",
@@ -37,6 +39,7 @@
     },
     {
       "description": "Test with no daghash or version",
+      "test_case_id": "spack-003",
       "test_group": "required",
       "test_type": "parse",
       "input": "pkg:spack/builtin/zlib",
@@ -54,6 +57,7 @@
     },
     {
       "description": "Test with no namespace",
+      "test_case_id": "spack-003",
       "test_group": "required",
       "test_type": "parse",
       "input": "pkg:spack/zlib@1.3.2",
