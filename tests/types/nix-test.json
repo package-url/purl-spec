@@ -2,8 +2,9 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
-      "description": "nix can be scoped. Roundtrip an input purl to canonical.",
-      "test_group": "recommended",
+      "test_case_id": "nix-001",
+      "description": "Validate nix PURL",
+      "test_group": "required",
       "test_type": "validate",
       "input": "pkg:nix/nixpkgs/haskellPackages._3d-graphics-examples@0.0.0.2",
       "expected_output": "pkg:nix/nixpkgs/haskellPackages._3d-graphics-examples@0.0.0.2",
@@ -11,7 +12,8 @@
       "expected_message": null
     },
     {
-      "description": "nix can be scoped",
+      "test_case_id": "nix-002",
+      "description": "Parse nix PURL",
       "test_group": "required",
       "test_type": "parse",
       "input": "pkg:nix/nixpkgs/haskellPackages._3d-graphics-examples@0.0.0.2",
@@ -19,7 +21,7 @@
         "type": "nix",
         "namespace": "nixpkgs",
         "name": "haskellPackages._3d-graphics-examples",
-        "version": "0.0.2",
+        "version": "0.0.0.2",
         "qualifiers": null,
         "subpath": null
       },
@@ -27,16 +29,8 @@
       "expected_message": null
     },
     {
-      "description": "nix can be scoped. Roundtrip a canonical input to canonical output.",
-      "test_group": "required",
-      "test_type": "validate",
-      "input": "pkg:nix/nixpkgs/haskellPackages._3d-graphics-examples@0.0.0.2",
-      "expected_output": "pkg:nix/nixpkgs/haskellPackages._3d-graphics-examples@0.0.0.2",
-      "expected_failure": false,
-      "expected_message": null
-    },
-    {
-      "description": "nix can be scoped",
+      "test_case_id": "nix-003",
+      "description": "Build nix PURL",
       "test_group": "required",
       "test_type": "build",
       "input": {
@@ -52,6 +46,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "nix-004",
       "description": "Parse test for PURL type: nix",
       "test_group": "required",
       "test_type": "parse",
@@ -70,7 +65,8 @@
       "expected_message": null
     },
     {
-      "description": "Roundtrip test for PURL type: nix",
+      "test_case_id": "nix-005",
+      "description": "Validate test for PURL type: nix",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629",
@@ -79,6 +75,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "nix-006",
       "description": "Build test for PURL type: nix",
       "test_group": "required",
       "test_type": "build",
@@ -97,31 +94,7 @@
       "expected_message": null
     },
     {
-      "description": "nix can be scoped. Roundtrip an input purl to canonical.",
-      "test_group": "recommended",
-      "test_type": "validate",
-      "input": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629",
-      "expected_output": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629",
-      "expected_failure": false,
-      "expected_message": null
-    },
-    {
-      "description": "valid nix purl without version",
-      "test_group": "recommended",
-      "test_type": "parse",
-      "input": "pkg:nix/nixpkgs/zthrottle",
-      "expected_output": {
-        "type": "nix",
-        "namespace": "nixpkgs",
-        "name": "zthrottle",
-        "version": null,
-        "qualifiers": null,
-        "subpath": null
-      },
-      "expected_failure": false,
-      "expected_message": null
-    },
-    {
+      "test_case_id": "nix-007",
       "description": "valid nix purl without version",
       "test_group": "required",
       "test_type": "parse",
@@ -138,55 +111,7 @@
       "expected_message": null
     },
     {
-      "description": "nix can be scoped with system and output",
-      "test_group": "required",
-      "test_type": "build",
-      "input": {
-        "type": "nix",
-        "namespace": "nixpkgs",
-        "name": "imlib2",
-        "version": "0.0.0.2",
-        "qualifiers": {
-          "commit": "ea04e1fdd523987348c468e8cb53cc36c575d629",
-          "system": "x86_64-linux",
-          "output": "dev"
-        },
-        "subpath": null
-      },
-      "expected_output": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629&system=x86_64-linux&output=dev",
-      "expected_failure": false,
-      "expected_message": null
-    },
-    {
-      "description": "Parse test for PURL type: nix, with system and output",
-      "test_group": "required",
-      "test_type": "parse",
-      "input": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629&system=x86_64-linux&output=dev",
-      "expected_output": {
-        "type": "nix",
-        "namespace": "nixpkgs",
-        "name": "imlib2",
-        "version": "0.0.0.2",
-        "qualifiers": {
-          "commit": "ea04e1fdd523987348c468e8cb53cc36c575d629",
-          "system": "x86_64-linux",
-          "output": "dev"
-        },
-        "subpath": null
-      },
-      "expected_failure": false,
-      "expected_message": null
-    },
-    {
-      "description": "Roundtrip test for PURL type: nix, with system and output",
-      "test_group": "required",
-      "test_type": "validate",
-      "input": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629&system=x86_64-linux&output=dev",
-      "expected_output": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629&system=x86_64-linux&output=dev",
-      "expected_failure": false,
-      "expected_message": null
-    },
-    {
+      "test_case_id": "nix-008",
       "description": "Build test for PURL type: nix, with system and output",
       "test_group": "required",
       "test_type": "build",
@@ -196,37 +121,31 @@
         "name": "imlib2",
         "version": "1.12.6",
         "qualifiers": {
-          "commit": "ea04e1fdd523987348c468e8cb53cc36c575d629"
+          "commit": "ea04e1fdd523987348c468e8cb53cc36c575d629",
+          "output": "dev",
+          "system": "x86_64-linux"
         },
         "subpath": null
       },
-      "expected_output": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629",
+      "expected_output": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629&output=dev&system=x86_64-linux",
       "expected_failure": false,
       "expected_message": null
     },
     {
-      "description": "nix can be scoped. Roundtrip an input purl to canonical with qualifiers",
-      "test_group": "recommended",
-      "test_type": "validate",
-      "input": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm/Hyprland&system=x86_64-linux&output=out",
-      "expected_output": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm/Hyprland&system=x86_64-linux&output=out",
-      "expected_failure": false,
-      "expected_message": null
-    },
-    {
-      "description": "valid nix purl with qualifiers",
-      "test_group": "recommended",
+      "test_case_id": "nix-009",
+      "description": "Parse test for PURL type: nix, with system and output",
+      "test_group": "required",
       "test_type": "parse",
-      "input": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm/Hyprland&system=x86_64-linux&output=out",
+      "input": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629&output=dev&system=x86_64-linux",
       "expected_output": {
         "type": "nix",
-        "namespace": "hyprland",
-        "name": "hyprland",
-        "version": null,
+        "namespace": "nixpkgs",
+        "name": "imlib2",
+        "version": "1.12.6",
         "qualifiers": {
-          "flakeref": "github:hyprwm/Hyprland",
-          "system": "x86_64-linux",
-          "output": "out"
+          "commit": "ea04e1fdd523987348c468e8cb53cc36c575d629",
+          "output": "dev",
+          "system": "x86_64-linux"
         },
         "subpath": null
       },
@@ -234,10 +153,21 @@
       "expected_message": null
     },
     {
+      "test_case_id": "nix-010",
+      "description": "Validate test for PURL type: nix, with system and output",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629&output=dev&system=x86_64-linux",
+      "expected_output": "pkg:nix/nixpkgs/imlib2@1.12.6?commit=ea04e1fdd523987348c468e8cb53cc36c575d629&output=dev&system=x86_64-linux",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "nix-011",
       "description": "Parse test for PURL type: nix, with system, output and flakeref",
       "test_group": "required",
       "test_type": "parse",
-      "input": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm/Hyprland&system=x86_64-linux&output=out",
+      "input": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm%2FHyprland&output=out&system=x86_64-linux",
       "expected_output": {
         "type": "nix",
         "namespace": "hyprland",
@@ -245,8 +175,8 @@
         "version": null,
         "qualifiers": {
           "flakeref": "github:hyprwm/Hyprland",
-          "system": "x86_64-linux",
-          "output": "out"
+          "output": "out",
+          "system": "x86_64-linux"
         },
         "subpath": null
       },
@@ -254,15 +184,17 @@
       "expected_message": null
     },
     {
-      "description": "Roundtrip test for PURL type: nix, with system, output and flakeref",
+      "test_case_id": "nix-012",
+      "description": "Validate test for PURL type: nix, with system, output and flakeref",
       "test_group": "required",
       "test_type": "validate",
-      "input": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm/Hyprland&system=x86_64-linux&output=out",
-      "expected_output": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm/Hyprland&system=x86_64-linux&output=out",
+      "input": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm%2FHyprland&output=out&system=x86_64-linux",
+      "expected_output": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm%2FHyprland&output=out&system=x86_64-linux",
       "expected_failure": false,
       "expected_message": null
     },
     {
+      "test_case_id": "nix-013",
       "description": "Build test for PURL type: nix, with system, output and flakeref",
       "test_group": "required",
       "test_type": "build",
@@ -273,16 +205,17 @@
         "version": null,
         "qualifiers": {
           "flakeref": "github:hyprwm/Hyprland",
-          "system": "x86_64-linux",
-          "output": "out"
+          "output": "out",
+          "system": "x86_64-linux"
         },
         "subpath": null
       },
-      "expected_output": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm/Hyprland&system=x86_64-linux&output=out",
+      "expected_output": "pkg:nix/hyprland/hyprland?flakeref=github:hyprwm%2FHyprland&output=out&system=x86_64-linux",
       "expected_failure": false,
       "expected_message": null
     },
     {
+      "test_case_id": "nix-014",
       "description": "nix failed to parse: missing namespace",
       "test_group": "required",
       "test_type": "parse",
@@ -292,6 +225,7 @@
       "expected_message": "Fails because namespace is missing"
     },
     {
+      "test_case_id": "nix-015",
       "description": "nix failed to build: missing namespace",
       "test_group": "required",
       "test_type": "build",
@@ -308,7 +242,8 @@
       "expected_message": "Fails because namespace is missing"
     },
     {
-      "description": "nix can be scoped - namespace case insensitive",
+      "test_case_id": "nix-016",
+      "description": "Parse test for PURL type: nix - namespace case insensitive",
       "test_group": "required",
       "test_type": "parse",
       "input": "pkg:nix/niXPkgs/haskellPackages._3d-graphics-examples@0.0.0.2",
@@ -316,7 +251,7 @@
         "type": "nix",
         "namespace": "nixpkgs",
         "name": "haskellPackages._3d-graphics-examples",
-        "version": "0.0.2",
+        "version": "0.0.0.2",
         "qualifiers": null,
         "subpath": null
       },
@@ -324,6 +259,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "nix-017",
       "description": "Build test for PURL type: nix - namespace case insensitive",
       "test_group": "required",
       "test_type": "build",
