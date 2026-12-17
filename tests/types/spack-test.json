@@ -1,0 +1,79 @@
+{
+  "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
+  "tests": [
+    {
+      "test_case_id": "spack-001",
+      "description": "Test with all schema elements",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:spack/builtin/zlib@1.3.2?daghash=u463uoum2lujbc2ug4fpbersp4jev2yl",
+      "expected_output": {
+        "type": "spack",
+        "namespace": "builtin",
+        "name": "zlib",
+        "version": "1.3.2",
+        "qualifiers": {
+          "daghash": "u463uoum2lujbc2ug4fpbersp4jev2yl"
+        },
+        "subpath": null
+      },
+      "expected_failure": false
+    },
+    {
+      "test_case_id": "spack-002",
+      "description": "Test with no daghash",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:spack/builtin/zlib@1.3.2",
+      "expected_output": {
+        "type": "spack",
+        "namespace": "builtin",
+        "name": "zlib",
+        "version": "1.3.2",
+        "qualifiers": {
+          "daghash": null
+        },
+        "subpath": null
+      },
+      "expected_failure": false
+    },
+    {
+      "test_case_id": "spack-003",
+      "description": "Test with no daghash or version",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:spack/builtin/zlib",
+      "expected_output": {
+        "type": "spack",
+        "namespace": "builtin",
+        "name": "zlib",
+        "version": null,
+        "qualifiers": {
+          "daghash": null
+        },
+        "subpath": null
+      },
+      "expected_failure": false
+    },
+    {
+      "test_case_id": "spack-004",
+      "description": "Test with no namespace",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:spack/zlib@1.3.2",
+      "expected_output": {
+        "type": "spack",
+        "namespace": "builtin",
+        "name": "zlib",
+        "version": "1.3.2",
+        "qualifiers": {
+          "daghash": null
+        },
+        "subpath": null
+      },
+      "expected_failure": true,
+      "expected_failure_reason": "",
+      "expected_message": "Should fail to parse PURL that has no namespace"
+    }
+  ]
+}
