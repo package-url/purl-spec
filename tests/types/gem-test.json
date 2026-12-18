@@ -140,6 +140,54 @@
       "expected_output": "pkg:gem/jruby-launcher@1.1.2?platform=java",
       "expected_failure": false,
       "expected_message": null
+    },
+    {
+      "test_case_id": "gem-011",
+      "description": "Ruby gem from a scoped gem.coop repository - parse",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:gem/action_controller-stashed_redirects@1.0.0?repository_url=https:%2F%2Fgem.coop%2F%40kaspth",
+      "expected_output": {
+        "type": "gem",
+        "namespace": null,
+        "name": "action_controller-stashed_redirects",
+        "version": "1.0.0",
+        "qualifiers": {
+          "repository_url": "https://gem.coop/@kaspth"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "gem-012",
+      "description": "Ruby gem from a scoped gem.coop repository - roundtrip",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:gem/action_controller-stashed_redirects@1.0.0?repository_url=https:%2F%2Fgem.coop%2F%40kaspth",
+      "expected_output": "pkg:gem/action_controller-stashed_redirects@1.0.0?repository_url=https:%2F%2Fgem.coop%2F%40kaspth",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "gem-013",
+      "description": "Ruby gem from a scoped gem.coop repository - build",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "gem",
+        "namespace": null,
+        "name": "action_controller-stashed_redirects",
+        "version": "1.0.0",
+        "qualifiers": {
+          "repository_url": "https://gem.coop/@kaspth"
+        },
+        "subpath": null
+      },
+      "expected_output": "pkg:gem/action_controller-stashed_redirects@1.0.0?repository_url=https:%2F%2Fgem.coop%2F%40kaspth",
+      "expected_failure": false,
+      "expected_message": null
     }
   ]
 }

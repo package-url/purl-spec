@@ -31,6 +31,7 @@
   ],
   "examples": [
     "pkg:gem/ruby-advisory-db-check@0.12.4",
-    "pkg:gem/jruby-launcher@1.1.2?platform=java"
+    "pkg:gem/jruby-launcher@1.1.2?platform=java",
+    "pkg:gem/action_controller-stashed_redirects@1.0.0?repository_url=https:%2F%2Fgem.coop%2F%40kaspth"
   ]
 }
