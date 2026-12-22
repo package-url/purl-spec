@@ -1,0 +1,52 @@
+name: Check Tests
+
+on:
+  push:
+    paths:
+      - "tests/spec/**/*-test.json"
+      - "tests/types/**/*-test.json"
+      # for testing in purl-spec fork:
+      - ".github/workflows/check-tests.yml"
+      - "etc/scripts/check_tests.py"
+    branches:
+      - main
+      # for testing in purl-spec fork:
+      - check-test-workflow-01
+  pull_request:
+    paths:
+      - "tests/spec/**/*-test.json"
+      - "tests/types/**/*-test.json"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: check-test-case-ids-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check-test-case-ids:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+
+      - name: Set up Python
+        uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: "3.10"  # matches datamodel-codegen --target-python-version in Makefile
+
+      - name: Install dependencies
+        run: make conf
+
+      - name: Validate code and data formats
+        run: make check
+        continue-on-error: true
+
+      - name: Format JSON files
+        run: make formatjson
+
+      - name: Check test_case_id values and report issues
+        run: python etc/scripts/check_tests.py tests
