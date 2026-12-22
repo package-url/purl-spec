@@ -6,8 +6,8 @@
       "description": "git namespace and name should be lowercased. Validate an input purl.",
       "test_group": "recommended",
       "test_type": "validate",
-      "input": "pkg:git/github/Package-url/purl-Spec@244fd47e07d1004f0aed9c",
-      "expected_output": "pkg:git/github/package-url/purl-spec@244fd47e07d1004f0aed9c",
+      "input": "pkg:git/github.com/Package-url/purl-Spec@244fd47e07d1004f0aed9c",
+      "expected_output": "pkg:git/github.com/package-url%2Fpurl-spec@244fd47e07d1004f0aed9c",
       "expected_failure": false,
       "expected_message": null
     },
@@ -20,7 +20,7 @@
       "expected_output": {
         "type": "git",
         "namespace": "codeberg.org",
-        "name": "forgejo/forgejo",
+        "name": "forgejo%2Fforgejo",
         "version": "a72d2c07cfca03b55371089de6aa230d8c951fa0",
         "qualifiers": null,
         "subpath": null
@@ -34,7 +34,7 @@
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:git/codeberg.org/forgejo/forgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0",
-      "expected_output": "pkg:git/codeberg.org/forgejo/forgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0",
+      "expected_output": "pkg:git/codeberg.org/forgejo%2Fforgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0",
       "expected_failure": false,
       "expected_message": null
     },
@@ -51,7 +51,7 @@
         "qualifiers": null,
         "subpath": null
       },
-      "expected_output": "pkg:git/codeberg.org/forgejo/forgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0",
+      "expected_output": "pkg:git/codeberg.org/forgejo%2Fforgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0",
       "expected_failure": false,
       "expected_message": null
     },
@@ -64,7 +64,7 @@
       "expected_output": {
         "type": "git",
         "namespace": "codeberg.org",
-        "name": "forgejo/forgejo",
+        "name": "forgejo%2Fforgejo",
         "version": "a72d2c07cfca03b55371089de6aa230d8c951fa0",
         "qualifiers": null,
         "subpath": "options/locale_readme.md"
@@ -78,7 +78,7 @@
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:git/codeberg.org/forgejo/forgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0#options/locale_readme.md",
-      "expected_output": "pkg:git/codeberg.org/forgejo/forgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0#options/locale_readme.md",
+      "expected_output": "pkg:git/codeberg.org/forgejo%2Fforgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0#options/locale_readme.md",
       "expected_failure": false,
       "expected_message": null
     },
@@ -95,7 +95,7 @@
         "qualifiers": null,
         "subpath": "options/locale_readme.md"
       },
-      "expected_output": "pkg:git/codeberg.org/forgejo/forgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0#options/locale_readme.md",
+      "expected_output": "pkg:git/codeberg.org/forgejo%2Fforgejo@a72d2c07cfca03b55371089de6aa230d8c951fa0#options/locale_readme.md",
       "expected_failure": false,
       "expected_message": null
     }
