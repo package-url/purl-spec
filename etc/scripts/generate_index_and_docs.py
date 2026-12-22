@@ -89,7 +89,8 @@ def generate_documentation(definition) -> str:
         if registered_values := component.get("registered_values"):
             lines.append("- **Registered values:**")
             for registered in registered_values:
-                lines.append(f"  - `{registered['value']}`: {registered['description']}")
+                value = registered["value"]
+                lines.append(f"  - '{value}': {registered['description']}")
 
         if permitted_characters := component.get("permitted_characters"):
             lines.append(f"- **Permitted Characters:** `{permitted_characters}`")
