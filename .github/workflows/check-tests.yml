@@ -6,12 +6,12 @@ on:
       - "tests/spec/**/*-test.json"
       - "tests/types/**/*-test.json"
       # for testing in purl-spec fork:
-      - ".github/workflows/check-tests.yml"
-      - "etc/scripts/check_tests.py"
+      # - ".github/workflows/check-tests.yml"
+      # - "etc/scripts/check_tests.py"
     branches:
       - main
       # for testing in purl-spec fork:
-      - check-test-workflow-01
+      # - check-test-workflow-01
   pull_request:
     paths:
       - "tests/spec/**/*-test.json"
