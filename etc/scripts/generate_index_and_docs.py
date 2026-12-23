@@ -86,6 +86,12 @@ def generate_documentation(definition) -> str:
             # only for namespace
             lines.append(f"- **Requirement:** {req.capitalize()}")
 
+        if registered_values := component.get("registered_values"):
+            lines.append("- **Registered values:**")
+            for registered in registered_values:
+                value = registered["value"]
+                lines.append(f"  - '{value}': {registered['description']}")
+
         if permitted_characters := component.get("permitted_characters"):
             lines.append(f"- **Permitted Characters:** `{permitted_characters}`")
 

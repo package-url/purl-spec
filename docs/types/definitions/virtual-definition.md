@@ -21,6 +21,9 @@ The structure of a PURL for this package type is:
 ## Namespace definition
 
 - **Requirement:** Required
+- **Registered values:**
+  - 'compiler': A virtual package that describes a toolchain to compile programs written in a given programming language
+  - 'interface': A virtual package that describes an implementation of a well-defined library interface
 
 ## Name definition
 
