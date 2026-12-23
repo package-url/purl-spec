@@ -51,5 +51,5 @@ The structure of a PURL for this package type is:
 - `pkg:nix/nixpkgs/haskellPackages._3d-graphics-examples@0.0.0.2`
 - `pkg:nix/nixpkgs/imlib2@1.12.6?commit=49a4bd0573c376468dd7996ddb6f9fa31d8c4d97`
 - `pkg:nix/nixpkgs/imlib2@1.12.6?commit=49a4bd0573c376468dd7996ddb6f9fa31d8c4d97&system=x86_64-linux&output=dev`
-- `pkg:nix/nixpkgs/ripgrep@14.1.0?flakeref=github:NixOS/nixpkgs/nixos-unstable`
-- `pkg:nix/hyprland/hyprland?flakeref=github:hyprwm/Hyprland&system=x86_64-linux&output=out`
+- `pkg:nix/nixpkgs/ripgrep@14.1.0?flakeref=github:NixOS%2Fnixpkgs%2Fnixos-unstable`
+- `pkg:nix/hyprland/hyprland?flakeref=github:hyprwm%2FHyprland&system=x86_64-linux&output=out`
