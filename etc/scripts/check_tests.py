@@ -12,7 +12,6 @@
     ~/dev/package-url/purl-spec/tests
 """
 
-
 import argparse
 import json
 from pathlib import Path
@@ -43,17 +42,14 @@ def prepare_file(path: Path):
 
     for number, case in enumerate(cases, start=1):
         if not isinstance(case, dict):
-            structural_errors.append(
-                f"{path}: tests[{number - 1}] is not a JSON object"
-            )
+            structural_errors.append(f"{path}: tests[{number - 1}] is not a JSON object")
             continue
 
         identifier = f"{prefix}-{number:03d}"
 
         if "test_case_id" not in case:
             missing_ids.append(
-                f"{path}: tests[{number - 1}] is missing test_case_id "
-                f"(expected {identifier!r})"
+                f"{path}: tests[{number - 1}] is missing test_case_id (expected {identifier!r})"
             )
             updated_cases.append({"test_case_id": identifier, **case})
 
@@ -80,7 +76,7 @@ def prepare_file(path: Path):
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Check and optionally add missing sequential "
-                    "test_case_id values in PURL test cases."
+        "test_case_id values in PURL test cases."
     )
     parser.add_argument("tests_dir", type=Path, help="the tests/ directory")
     parser.add_argument(
