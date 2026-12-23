@@ -1,8 +1,8 @@
 # Annex C (informative) ABNF Grammar
-This Annex documents the Augmented Backus-Naur Form (ABNF) grammar for PURL strings.
+This Annex documents the Augmented Backus-Naur Form ([ABNF](https://ecma-tc54.github.io/ECMA-427/#sec-normative-references)) grammar for PURL strings.
 
 A valid PURL string adheres to the following grammar with the syntax defined
-according to [RFC 5234: Augmented BNF for Syntax Specifications: ABNF](https://datatracker.ietf.org/doc/html/rfc5234).
+according to [RFC 5234](https://ecma-tc54.github.io/ECMA-427/#sec-normative-references): Augmented BNF for Syntax Specifications: ABNF.
 
 ```abnf
 PURL = scheme ":" type
@@ -80,9 +80,10 @@ pct-encoded-ns = percent (
                     )
 ```
 
-Conformance to this grammar for valid PURL strings is necessary but not sufficient because the following constraints of the specification are not expressible in ABNF. These constraints apply in addition to the grammar.
+Conformance to this grammar for valid PURL strings is necessary but not sufficient because the following constraints of the specification are not expressible in [ABNF](https://ecma-tc54.github.io/ECMA-427/#sec-normative-references). These constraints apply in addition to the grammar.
 
-- Each `<qualifier-key>` shall be unique within `<qualifiers>`.
-- The octets decoded from a sequence of `<pct-encoded>`/`<pct-encoded-ns>` shall
-  form a valid UTF-8 encoding per [RFC 3629](https://datatracker.ietf.org/doc/html/rfc3629).
-- **Type**-specific rules may further restrict any component.
+- Each `key` shall be unique among all the keys of the `qualifiers`
+  component as required by [Qualifiers](https://ecma-tc54.github.io/ECMA-427/#sec-purl-specification-rules-qualifiers).
+- The octets decoded from a sequence of `pct-encoded`/`pct-encoded-ns`
+  shall form a valid UTF-8 encoding per [RFC 3629](https://ecma-tc54.github.io/ECMA-427/#sec-normative-references) as required by [Character encoding](https://ecma-tc54.github.io/ECMA-427/#sec-purl-specification-character-encoding).
+- Type-specific rules may further restrict any component.
