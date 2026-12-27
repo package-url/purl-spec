@@ -3,11 +3,11 @@
   "tests": [
     {
       "test_case_id": "git-001",
-      "description": "git namespace and name should be lowercased. Validate an input purl.",
+      "description": "git namespace and name are case sensitive and must be preserved. Validate an input purl.",
       "test_group": "recommended",
       "test_type": "validate",
       "input": "pkg:git/github/Package-url/purl-Spec@244fd47e07d1004f0aed9c",
-      "expected_output": "pkg:git/github/package-url/purl-spec@244fd47e07d1004f0aed9c",
+      "expected_output": "pkg:git/github/Package-url/purl-Spec@244fd47e07d1004f0aed9c",
       "expected_failure": false,
       "expected_message": null
     },
