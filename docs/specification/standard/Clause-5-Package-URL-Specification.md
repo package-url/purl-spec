@@ -61,7 +61,7 @@ specifications can be found at the following resources:
     `username`, `password`, `host` and `port` components).
 
 - Special URL schemes as defined in https://url.spec.whatwg.org/ such as
-  **file://`, `https://`, `http://` and `ftp://` are not valid PURL
+  `file://`, `https://`, `http://` and `ftp://` are not valid PURL
   types. They are valid URL or [URI](https://ecma-tc54.github.io/ECMA-427/#dfn-rfc-3986)
   schemes but they are not a valid PURL scheme. They may be used to reference
   URLs in separate attributes outside of a PURL or within a PURL qualifier.
@@ -189,7 +189,7 @@ ignore and remove all such '/' characters.
     - may contain any Unicode character other than '/' unless the package's
       `type` definition further restricts the allowed characters
 - A URL host or Authority shall not be used as a `namespace`. Use instead a
-  **repository_url** qualifier. Note however, that for some types, the
+  `repository_url` qualifier. Note however, that for some types, the
   `namespace` may look like a host.
 
 ### 5.6.4 Name
