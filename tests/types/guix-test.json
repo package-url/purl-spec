@@ -1,0 +1,425 @@
+{
+  "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
+  "tests": [
+    {
+      "test_case_id": "guix-001",
+      "description": "Parse a versioned package from the official Guix channel.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix/drawing@1.0.2",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "drawing",
+        "version": "1.0.2",
+        "qualifiers": null,
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-002",
+      "description": "Validate a versioned PURL from the official Guix channel.",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:guix/guix/drawing@1.0.2",
+      "expected_output": "pkg:guix/guix/drawing@1.0.2",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-003",
+      "description": "Build a versioned PURL from the official Guix channel.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "drawing",
+        "version": "1.0.2",
+        "qualifiers": null,
+        "subpath": null
+      },
+      "expected_output": "pkg:guix/guix/drawing@1.0.2",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-004",
+      "description": "Parse a PURL with a Guix git-version string.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix/example-tool@1.4.0-1.9e8c3d2",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "example-tool",
+        "version": "1.4.0-1.9e8c3d2",
+        "qualifiers": null,
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-005",
+      "description": "Validate a PURL with a Guix git-version string.",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:guix/guix/example-tool@1.4.0-1.9e8c3d2",
+      "expected_output": "pkg:guix/guix/example-tool@1.4.0-1.9e8c3d2",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-006",
+      "description": "Build a Guix git-versioned PURL from the official Guix channel.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "example-tool",
+        "version": "1.4.0-1.9e8c3d2",
+        "qualifiers": null,
+        "subpath": null
+      },
+      "expected_output": "pkg:guix/guix/example-tool@1.4.0-1.9e8c3d2",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-007",
+      "description": "Parse a PURL selecting the doc output of glib.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix/glib?output=doc",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "glib",
+        "version": null,
+        "qualifiers": {
+          "output": "doc"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-008",
+      "description": "Validate a PURL selecting the doc output of glib.",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:guix/guix/glib?output=doc",
+      "expected_output": "pkg:guix/guix/glib?output=doc",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-009",
+      "description": "Build a PURL selecting the doc output of glib.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "glib",
+        "version": null,
+        "qualifiers": {
+          "output": "doc"
+        },
+        "subpath": null
+      },
+      "expected_output": "pkg:guix/guix/glib?output=doc",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-010",
+      "description": "Parse a PURL selecting the bin output of glib.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix/glib?output=bin",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "glib",
+        "version": null,
+        "qualifiers": {
+          "output": "bin"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-011",
+      "description": "Parse a PURL with commit, module, system, and variable qualifiers.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix/inkscape@1.4.4?commit=e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039&module=gnu%2Fpackages%2Finkscape&system=x86_64-linux&variable=inkscape%2Fpinned",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "inkscape",
+        "version": "1.4.4",
+        "qualifiers": {
+          "commit": "e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039",
+          "module": "gnu/packages/inkscape",
+          "system": "x86_64-linux",
+          "variable": "inkscape/pinned"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-012",
+      "description": "Validate a PURL with commit, module, system, and variable qualifiers.",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:guix/guix/inkscape@1.4.4?commit=e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039&module=gnu%2Fpackages%2Finkscape&system=x86_64-linux&variable=inkscape%2Fpinned",
+      "expected_output": "pkg:guix/guix/inkscape@1.4.4?commit=e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039&module=gnu%2Fpackages%2Finkscape&system=x86_64-linux&variable=inkscape%2Fpinned",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-013",
+      "description": "Build a PURL with commit, module, system, and variable qualifiers.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "inkscape",
+        "version": "1.4.4",
+        "qualifiers": {
+          "commit": "e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039",
+          "module": "gnu/packages/inkscape",
+          "system": "x86_64-linux",
+          "variable": "inkscape/pinned"
+        },
+        "subpath": null
+      },
+      "expected_output": "pkg:guix/guix/inkscape@1.4.4?commit=e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039&module=gnu%2Fpackages%2Finkscape&system=x86_64-linux&variable=inkscape%2Fpinned",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-014",
+      "description": "Parse a cross-compiled package PURL with system and target qualifiers.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix/hello@2.12.1?system=x86_64-linux&target=aarch64-linux-gnu",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "hello",
+        "version": "2.12.1",
+        "qualifiers": {
+          "system": "x86_64-linux",
+          "target": "aarch64-linux-gnu"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-015",
+      "description": "Validate a cross-compiled package PURL with system and target qualifiers.",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:guix/guix/hello@2.12.1?system=x86_64-linux&target=aarch64-linux-gnu",
+      "expected_output": "pkg:guix/guix/hello@2.12.1?system=x86_64-linux&target=aarch64-linux-gnu",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-016",
+      "description": "Build a cross-compiled package PURL with system and target qualifiers.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "hello",
+        "version": "2.12.1",
+        "qualifiers": {
+          "system": "x86_64-linux",
+          "target": "aarch64-linux-gnu"
+        },
+        "subpath": null
+      },
+      "expected_output": "pkg:guix/guix/hello@2.12.1?system=x86_64-linux&target=aarch64-linux-gnu",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-017",
+      "description": "Parse a versioned package from guix-science with its repository URL.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix-science/python-scanpy@1.10.2?repository_url=https:%2F%2Fcodeberg.org%2Fguix-science%2Fguix-science.git",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix-science",
+        "name": "python-scanpy",
+        "version": "1.10.2",
+        "qualifiers": {
+          "repository_url": "https://codeberg.org/guix-science/guix-science.git"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-018",
+      "description": "Parse a versioned package from the Nonguix channel with its repository URL.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/nonguix/linux-firmware@20261019?repository_url=https:%2F%2Fgitlab.com%2Fnonguix%2Fnonguix",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "nonguix",
+        "name": "linux-firmware",
+        "version": "20261019",
+        "qualifiers": {
+          "repository_url": "https://gitlab.com/nonguix/nonguix"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-019",
+      "description": "Validate a Nonguix PURL with its repository URL.",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:guix/nonguix/linux-firmware@20261019?repository_url=https:%2F%2Fgitlab.com%2Fnonguix%2Fnonguix",
+      "expected_output": "pkg:guix/nonguix/linux-firmware@20261019?repository_url=https:%2F%2Fgitlab.com%2Fnonguix%2Fnonguix",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-020",
+      "description": "Build a Nonguix PURL with its version and repository URL.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": "nonguix",
+        "name": "linux-firmware",
+        "version": "20261019",
+        "qualifiers": {
+          "repository_url": "https://gitlab.com/nonguix/nonguix"
+        },
+        "subpath": null
+      },
+      "expected_output": "pkg:guix/nonguix/linux-firmware@20261019?repository_url=https:%2F%2Fgitlab.com%2Fnonguix%2Fnonguix",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-021",
+      "description": "Parse an official-channel package PURL without a version or qualifiers.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/guix/hello",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "guix",
+        "name": "hello",
+        "version": null,
+        "qualifiers": null,
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-022",
+      "description": "Parse a PURL containing both output and repository_url qualifiers.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:guix/nonguix/example-package@1.0?output=bin&repository_url=https:%2F%2Fgitlab.com%2Fnonguix%2Fnonguix",
+      "expected_output": {
+        "type": "guix",
+        "namespace": "nonguix",
+        "name": "example-package",
+        "version": "1.0",
+        "qualifiers": {
+          "output": "bin",
+          "repository_url": "https://gitlab.com/nonguix/nonguix"
+        },
+        "subpath": null
+      },
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-023",
+      "description": "Build a PURL containing both output and repository_url qualifiers.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": "nonguix",
+        "name": "example-package",
+        "version": "1.0",
+        "qualifiers": {
+          "output": "bin",
+          "repository_url": "https://gitlab.com/nonguix/nonguix"
+        },
+        "subpath": null
+      },
+      "expected_output": "pkg:guix/nonguix/example-package@1.0?output=bin&repository_url=https:%2F%2Fgitlab.com%2Fnonguix%2Fnonguix",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-024",
+      "description": "Normalize an unencoded repository URL qualifier to valid PURL encoding.",
+      "test_group": "recommended",
+      "test_type": "validate",
+      "input": "pkg:guix/nonguix/example-package@1.0?repository_url=https://gitlab.com/nonguix/nonguix",
+      "expected_output": "pkg:guix/nonguix/example-package@1.0?repository_url=https:%2F%2Fgitlab.com%2Fnonguix%2Fnonguix",
+      "expected_failure": false,
+      "expected_message": null
+    },
+    {
+      "test_case_id": "guix-025",
+      "description": "Reject a Guix PURL without the required channel namespace.",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:guix/drawing@1.0.2",
+      "expected_output": null,
+      "expected_failure": true,
+      "expected_message": "The Guix PURL type requires a channel namespace."
+    },
+    {
+      "test_case_id": "guix-026",
+      "description": "Reject building a Guix PURL without the required channel namespace.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "guix",
+        "namespace": null,
+        "name": "drawing",
+        "version": "1.0.2",
+        "qualifiers": null,
+        "subpath": null
+      },
+      "expected_output": null,
+      "expected_failure": true,
+      "expected_message": "The Guix PURL type requires a channel namespace."
+    }
+  ]
+}
