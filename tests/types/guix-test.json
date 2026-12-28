@@ -20,7 +20,7 @@
     },
     {
       "test_case_id": "guix-002",
-      "description": "Validate a canonical versioned PURL from the official Guix channel.",
+      "description": "Validate a versioned PURL from the official Guix channel.",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:guix/guix/drawing@1.0.2",
@@ -110,7 +110,7 @@
     },
     {
       "test_case_id": "guix-008",
-      "description": "Validate a canonical PURL selecting the doc output of glib.",
+      "description": "Validate a PURL selecting the doc output of glib.",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:guix/guix/glib?output=doc",
@@ -180,7 +180,7 @@
     },
     {
       "test_case_id": "guix-012",
-      "description": "Validate a canonical PURL with commit, module, system, and variable qualifiers.",
+      "description": "Validate a PURL with commit, module, system, and variable qualifiers.",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:guix/guix/inkscape@1.4.4?commit=e4fa74f7478d9d53f95a8b78ef1d1be5a5e01039&module=gnu%2Fpackages%2Finkscape&system=x86_64-linux&variable=inkscape%2Fpinned",
@@ -232,7 +232,7 @@
     },
     {
       "test_case_id": "guix-015",
-      "description": "Validate a canonical cross-compilation PURL with system and target qualifiers.",
+      "description": "Validate a cross-compiled package PURL with system and target qualifiers.",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:guix/guix/hello@2.12.1?system=x86_64-linux&target=aarch64-linux-gnu",
@@ -300,7 +300,7 @@
     },
     {
       "test_case_id": "guix-019",
-      "description": "Validate a canonical Nonguix PURL with its repository URL.",
+      "description": "Validate a Nonguix PURL with its repository URL.",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:guix/nonguix/linux-firmware@20261019?repository_url=https:%2F%2Fgitlab.com%2Fnonguix%2Fnonguix",
