@@ -77,7 +77,7 @@ Example:
 
 ### B.3.3 file_name qualifier
 This `qualifier` is intended for the use case where you need to specify the
-name of a package archive or other file. Use the **subpath** component for the
+name of a package archive or other file. Use the `subpath` component for the
 use case where you need to specify a PURL at the file level.
 
 Examples:
@@ -144,7 +144,7 @@ Examples:
 ### B.3.6 vers qualifier
 The primary use cases for this `qualifier` are to identify a version range
 for dependency analysis or vulnerability reporting. Use of this `qualifier`
-is mutually exclusive with use of the `version` component. The `value`for
+is mutually exclusive with use of the `version` component. The `value` for
 a 'vers' `key` should adhere to the [Version Range Specification](https://github.com/Ecma-TC54/ECMA-436).
 
 Example:
