@@ -2,6 +2,7 @@
   "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
   "tests": [
     {
+      "test_case_id": "guix-001",
       "description": "Parse a versioned package from the official Guix channel.",
       "test_group": "required",
       "test_type": "parse",
@@ -18,6 +19,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-002",
       "description": "Validate a canonical versioned PURL from the official Guix channel.",
       "test_group": "required",
       "test_type": "validate",
@@ -27,6 +29,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-003",
       "description": "Build a versioned PURL from the official Guix channel.",
       "test_group": "required",
       "test_type": "build",
@@ -43,6 +46,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-004",
       "description": "Parse a PURL with a Guix git-version string.",
       "test_group": "required",
       "test_type": "parse",
@@ -59,6 +63,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-005",
       "description": "Validate a PURL with a Guix git-version string.",
       "test_group": "required",
       "test_type": "validate",
@@ -68,6 +73,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-006",
       "description": "Build a Guix git-versioned PURL from the official Guix channel.",
       "test_group": "required",
       "test_type": "build",
@@ -84,6 +90,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-007",
       "description": "Parse a PURL selecting the doc output of glib.",
       "test_group": "required",
       "test_type": "parse",
@@ -102,6 +109,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-008",
       "description": "Validate a canonical PURL selecting the doc output of glib.",
       "test_group": "required",
       "test_type": "validate",
@@ -111,6 +119,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-009",
       "description": "Build a PURL selecting the doc output of glib.",
       "test_group": "required",
       "test_type": "build",
@@ -129,6 +138,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-010",
       "description": "Parse a PURL selecting the bin output of glib.",
       "test_group": "required",
       "test_type": "parse",
@@ -147,6 +157,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-011",
       "description": "Parse a PURL with commit, module, system, and variable qualifiers.",
       "test_group": "required",
       "test_type": "parse",
@@ -168,6 +179,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-012",
       "description": "Validate a canonical PURL with commit, module, system, and variable qualifiers.",
       "test_group": "required",
       "test_type": "validate",
@@ -177,6 +189,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-013",
       "description": "Build a PURL with commit, module, system, and variable qualifiers.",
       "test_group": "required",
       "test_type": "build",
@@ -198,6 +211,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-014",
       "description": "Parse a cross-compiled package PURL with system and target qualifiers.",
       "test_group": "required",
       "test_type": "parse",
@@ -217,6 +231,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-015",
       "description": "Validate a canonical cross-compilation PURL with system and target qualifiers.",
       "test_group": "required",
       "test_type": "validate",
@@ -226,6 +241,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-016",
       "description": "Build a cross-compiled package PURL with system and target qualifiers.",
       "test_group": "required",
       "test_type": "build",
@@ -245,6 +261,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-017",
       "description": "Parse a versioned package from guix-science with its repository URL.",
       "test_group": "required",
       "test_type": "parse",
@@ -263,6 +280,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-018",
       "description": "Parse a versioned package from the Nonguix channel with its repository URL.",
       "test_group": "required",
       "test_type": "parse",
@@ -281,6 +299,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-019",
       "description": "Validate a canonical Nonguix PURL with its repository URL.",
       "test_group": "required",
       "test_type": "validate",
@@ -290,6 +309,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-020",
       "description": "Build a Nonguix PURL with its version and repository URL.",
       "test_group": "required",
       "test_type": "build",
@@ -308,6 +328,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-021",
       "description": "Parse an official-channel package PURL without a version or qualifiers.",
       "test_group": "required",
       "test_type": "parse",
@@ -324,6 +345,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-022",
       "description": "Parse a PURL containing both output and repository_url qualifiers.",
       "test_group": "required",
       "test_type": "parse",
@@ -343,6 +365,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-023",
       "description": "Build a PURL containing both output and repository_url qualifiers.",
       "test_group": "required",
       "test_type": "build",
@@ -362,7 +385,8 @@
       "expected_message": null
     },
     {
-      "description": "Normalize an unencoded repository URL qualifier to canonical PURL encoding.",
+      "test_case_id": "guix-024",
+      "description": "Normalize an unencoded repository URL qualifier to valid PURL encoding.",
       "test_group": "recommended",
       "test_type": "validate",
       "input": "pkg:guix/nonguix/example-package@1.0?repository_url=https://gitlab.com/nonguix/nonguix",
@@ -371,6 +395,7 @@
       "expected_message": null
     },
     {
+      "test_case_id": "guix-025",
       "description": "Reject a Guix PURL without the required channel namespace.",
       "test_group": "required",
       "test_type": "validate",
@@ -380,6 +405,7 @@
       "expected_message": "The Guix PURL type requires a channel namespace."
     },
     {
+      "test_case_id": "guix-026",
       "description": "Reject building a Guix PURL without the required channel namespace.",
       "test_group": "required",
       "test_type": "build",

@@ -22,7 +22,7 @@
 - ``gitea`` for Gitea-based packages
 - ``gitlab`` for GitLab-based packages
 - ``gradle`` for Gradle plugins
-- ``guix`` for Guix packages
+- ``guix`` for Guix packages - See https://github.com/package-url/purl-spec/pull/1081
 - ``haxe`` for Haxe packages
 - ``helm`` for Kubernetes packages - See https://github.com/package-url/purl-spec/pull/236
 - ``melpa`` for Emacs packages
