@@ -15,7 +15,7 @@ square brackets "[]" indicate a link to be provided later.*
 In the PURL context "parse" means a process where you analyze a
 PURL string to create a data set (JSON object) containing valid PURL component
 data. See [How-to Guides] for important definitions and an explanation of how
-this parsing process is related to PURL test case of `test_type`: 'parse'.
+this parsing process is related to PURL test cases of `test_type`: 'parse'.
 
 This process has three major steps documented below:
   - Parsing a PURL string into a set of PURL components
@@ -28,7 +28,7 @@ A PURL is a URL composed of seven components:
 `scheme:type/namespace/name@version?qualifiers#subpath`
 
 Components are separated by a specific character for unambiguous parsing.
-The process for parsing a PURL string into its components works:
+The process for parsing a PURL string into its components is:
   - from right to left for the `subpath` and `qualifiers` components
   - from left to right for the `scheme` and `type` components
   - from right to left for the `version`, `name`, and `namespace` components

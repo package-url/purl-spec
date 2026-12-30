@@ -17,17 +17,19 @@ indicate a link to be provided later.*
 The core specification for PURL (Package-URL) is
 [ECMA-427 2nd Edition Clause 5](https://ecma-tc54.github.io/ECMA-427/#sec-purl-specification).
 Another key specification reference is the set of PURL `type` definitions
-which define the structure of specific PURL `types` as documented in [ECMA-427: PURL type definitions](https://ecma-tc54.github.io/ECMA-427/#sec-purl-specification-type-definitions).
+which define the structure of specific PURL `types` as documented in
+[ECMA-427: PURL type definitions](https://ecma-tc54.github.io/ECMA-427/#sec-purl-specification-type-definitions).
 
-There are two rules related to the set of registered PURL type definitions for
-conforming PURL implementations to validate the PURL type component of a PURL:
+There are two rules related to the set of registered PURL `type` definitions
+for conforming PURL implementations to validate the PURL `type` component of a
+PURL:
 
 - If the PURL `type` is registered, then the PURL is invalid if it does not
   conform to all of the rules from the corresponding PURL `type` definition.
 - If the PURL `type` is not registered, then the `type` component is valid if
   it conforms to the rules stated in the component rules in [ECMA-427: Rules for each PURL component](https://ecma-tc54.github.io/ECMA-427/#sec-purl-specification-component-rules).
-  In this case an implementation should report a warning that the PURL type is
-  not registered.
+  In this case an implementation should report a warning that the PURL `type`
+  is not registered.
 
 The PURL How-to guides are informed by the [Diátaxis](https://diataxis.fr/how-to-guides/)
 approach for technical documentation.
