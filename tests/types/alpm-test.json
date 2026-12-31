@@ -22,7 +22,7 @@
     },
     {
       "test_case_id": "alpm-002",
-      "description": "Roundtrip test for PURL type: alpm",
+      "description": "Validation test for PURL type: alpm",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:alpm/arch/pacman@6.0.1-1?arch=x86_64",
@@ -32,7 +32,7 @@
     },
     {
       "test_case_id": "alpm-003",
-      "description": "Build test  for PURL type: alpm",
+      "description": "Build test for PURL type: alpm",
       "test_group": "required",
       "test_type": "build",
       "input": {
@@ -70,7 +70,7 @@
     },
     {
       "test_case_id": "alpm-005",
-      "description": "Roundtrip test for PURL type: alpm",
+      "description": "Validation test for PURL type: alpm",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:alpm/arch/python-pip@21.0-1?arch=any",
@@ -80,7 +80,7 @@
     },
     {
       "test_case_id": "alpm-006",
-      "description": "Build test  for PURL type: alpm",
+      "description": "Build test for PURL type: alpm",
       "test_group": "required",
       "test_type": "build",
       "input": {
@@ -118,7 +118,7 @@
     },
     {
       "test_case_id": "alpm-008",
-      "description": "Roundtrip test for PURL type: alpm",
+      "description": "Validation test for PURL type: alpm",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:alpm/arch/containers-common@1:0.47.4-4?arch=x86_64",
@@ -128,7 +128,7 @@
     },
     {
       "test_case_id": "alpm-009",
-      "description": "Build test  for PURL type: alpm",
+      "description": "Build test for PURL type: alpm",
       "test_group": "required",
       "test_type": "build",
       "input": {
@@ -144,6 +144,45 @@
       "expected_output": "pkg:alpm/arch/containers-common@1:0.47.4-4?arch=x86_64",
       "expected_failure": false,
       "expected_message": null
+    },
+    {
+      "test_case_id": "alpm-010",
+      "description": "A namespace is always required.",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:alpm/pacman@6.0.1-1?arch=x86_64",
+      "expected_output": null,
+      "expected_failure": true,
+      "expected_message": "An alpm PURL without a namespace is invalid."
+    },
+    {
+      "test_case_id": "alpm-011",
+      "description": "A namespace is always required.",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "alpm",
+        "namespace": null,
+        "name": "containers-common",
+        "version": "1:0.47.4-4",
+        "qualifiers": {
+          "arch": "x86_64"
+        },
+        "subpath": null
+      },
+      "expected_output": null,
+      "expected_failure": true,
+      "expected_message": "An alpm PURL without a namespace is invalid."
+    },
+    {
+      "test_case_id": "alpm-012",
+      "description": "Failing validation test for PURL type: alpm",
+      "test_group": "required",
+      "test_type": "validate",
+      "input": "pkg:alpm/arch/KiCad-library@10.0.9-1?arch=any",
+      "expected_output": null,
+      "expected_failure": true,
+      "expected_message": "An alpm name with an uppercase letter is not valid."
     }
   ]
 }
