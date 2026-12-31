@@ -22,7 +22,7 @@
     },
     {
       "test_case_id": "apk-002",
-      "description": "Roundtrip test for PURL type: apk",
+      "description": "Validation test for PURL type: apk",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:apk/alpine/curl@7.83.0-r0?arch=x86",
@@ -32,7 +32,7 @@
     },
     {
       "test_case_id": "apk-003",
-      "description": "Build test  for PURL type: apk",
+      "description": "Build test for PURL type: apk",
       "test_group": "required",
       "test_type": "build",
       "input": {
@@ -70,7 +70,7 @@
     },
     {
       "test_case_id": "apk-005",
-      "description": "Roundtrip test for PURL type: apk",
+      "description": "Validation test for PURL type: apk",
       "test_group": "required",
       "test_type": "validate",
       "input": "pkg:apk/alpine/apk@2.12.9-r3?arch=x86",
@@ -80,7 +80,7 @@
     },
     {
       "test_case_id": "apk-006",
-      "description": "Build test  for PURL type: apk",
+      "description": "Build test for PURL type: apk",
       "test_group": "required",
       "test_type": "build",
       "input": {
@@ -96,6 +96,35 @@
       "expected_output": "pkg:apk/alpine/apk@2.12.9-r3?arch=x86",
       "expected_failure": false,
       "expected_message": null
+    },
+    {
+      "test_case_id": "apk-007",
+      "description": "Failing build test for PURL type: apk",
+      "test_group": "required",
+      "test_type": "build",
+      "input": {
+        "type": "apk",
+        "namespace": null,
+        "name": "curl",
+        "version": "7.83.0-r0",
+        "qualifiers": {
+          "arch": "x86"
+        },
+        "subpath": null
+      },
+      "expected_output": null,
+      "expected_failure": true,
+      "expected_message": "An apk PURL without a namespace is invalid."
+    },
+    {
+      "test_case_id": "apk-008",
+      "description": "Failing parse test for PURL type: apk",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "pkg:apk/alpine/APK@2.12.9-r3?arch=x86",
+      "expected_output": null,
+      "expected_failure": true,
+      "expected_message": "An apk name with an uppercase letter is not valid."
     }
   ]
 }
